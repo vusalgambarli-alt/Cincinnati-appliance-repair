@@ -1102,12 +1102,12 @@ header .logo-icon.logo-wide { height: 60px; filter: none; }
             <label>Time Window</label>
             <select name="time_window" id="timeWindow" required>
               <option value="">Select a window...</option>
-              <option>8:00 AM – 10:00 AM</option>
-              <option>10:00 AM – 12:00 PM</option>
-              <option>12:00 PM – 2:00 PM</option>
-              <option>2:00 PM – 4:00 PM</option>
-              <option>4:00 PM – 6:00 PM</option>
-              <option>6:00 PM – 8:00 PM</option>
+              <option data-h="8">8:00 AM – 10:00 AM</option>
+              <option data-h="10">10:00 AM – 12:00 PM</option>
+              <option data-h="12">12:00 PM – 2:00 PM</option>
+              <option data-h="14">2:00 PM – 4:00 PM</option>
+              <option data-h="16">4:00 PM – 6:00 PM</option>
+              <option data-h="18">6:00 PM – 8:00 PM</option>
             </select>
           </div>
         </div>
@@ -1927,20 +1927,31 @@ document.querySelectorAll('a[href^="#"]').forEach(a => {
 </script>
 
 <script>
-/* Booking date: today through 60 days out. */
+/* Booking date: from today (New York time) up to 60 days, no Sundays; today's windows that already started are disabled. */
 (function () {
-  var d = document.getElementById('prefDate');
-  if (!d) return;
-  function iso(dt) {
-    return dt.getFullYear() + '-' +
-      String(dt.getMonth() + 1).padStart(2, '0') + '-' +
-      String(dt.getDate()).padStart(2, '0');
+  var d = document.getElementById('prefDate'), w = document.getElementById('timeWindow');
+  if (!d || !w) return;
+  function ny() {
+    var p = {}; new Intl.DateTimeFormat('en-US', { timeZone: 'America/New_York', year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', hourCycle: 'h23' })
+      .formatToParts(new Date()).forEach(function (x) { p[x.type] = x.value; });
+    return { day: p.year + '-' + p.month + '-' + p.day, h: parseInt(p.hour, 10) };
   }
-  var today = new Date();
-  var max = new Date();
-  max.setDate(max.getDate() + 60);
-  d.min = iso(today);
-  d.max = iso(max);
+  function addDays(iso, n) { var t = new Date(iso + 'T12:00:00Z'); t.setUTCDate(t.getUTCDate() + n); return t.toISOString().slice(0, 10); }
+  var now = ny(), first = now.day;
+  if (now.h >= 18) first = addDays(first, 1);           // after the last window starts → tomorrow
+  if (new Date(first + 'T12:00:00Z').getUTCDay() === 0) first = addDays(first, 1); // closed on Sundays
+  d.min = first; d.max = addDays(now.day, 60); d.value = first;
+  function sync() {
+    var t = ny(), today = d.value === t.day, sun = d.value && new Date(d.value + 'T12:00:00Z').getUTCDay() === 0;
+    d.setCustomValidity(sun ? 'We are closed on Sundays — please pick another day.' : '');
+    for (var i = 0; i < w.options.length; i++) {
+      var o = w.options[i], h = o.getAttribute('data-h');
+      if (h === null) continue;
+      o.disabled = today && parseInt(h, 10) <= t.h;
+    }
+    if (w.selectedOptions[0] && w.selectedOptions[0].disabled) w.value = '';
+  }
+  d.addEventListener('change', sync); sync();
 })();
 </script>
 <script>
