@@ -51,3 +51,8 @@ footer li{margin-bottom:6px}
 footer p{color:var(--gray-300)}
 .footer-bottom{border-top:1px solid rgba(255,255,255,.1);padding-top:18px;font-size:13px}
 @media(max-width:760px){.footer-grid{grid-template-columns:1fr 1fr}.btn-outline.hide-sm{display:none}.logo img{height:38px}.header-ctas .btn-primary{padding:10px 12px;font-size:14px}}
+
+.top-nav{display:flex;gap:18px}
+.top-nav a{color:#e6e9ef;text-decoration:none;font-weight:600;font-size:15px}
+.top-nav a:hover{color:var(--accent)}
+@media(max-width:760px){.top-nav{gap:10px}.top-nav a{font-size:13px}.top-nav a:nth-child(-n+3){display:none}}
