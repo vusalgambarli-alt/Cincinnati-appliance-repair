@@ -53,7 +53,7 @@ document.getElementById('bookForm').addEventListener('submit', async (e) => {
   }
   function addDays(iso, n) { var t = new Date(iso + 'T12:00:00Z'); t.setUTCDate(t.getUTCDate() + n); return t.toISOString().slice(0, 10); }
   var now = ny(), first = now.day;
-  if (now.h >= 18) first = addDays(first, 1);           // after the last window starts → tomorrow
+  if (now.h >= 17) first = addDays(first, 1);           // after the last window starts → tomorrow
   if (new Date(first + 'T12:00:00Z').getUTCDay() === 0) first = addDays(first, 1); // closed on Sundays
   d.min = first; d.max = addDays(now.day, 60); d.value = first;
   function sync() {

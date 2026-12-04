@@ -1042,9 +1042,9 @@ header .logo-icon.logo-wide { height: 60px; filter: none; }
 <section class="hero">
   <div class="container hero-grid">
     <div>
-      <div class="hero-tag" id="heroCall">📅 Book online now — we'll call you at 8 AM</div>
+      <div class="hero-tag" id="heroCall">📅 Book online now — we'll call you at 7 AM</div>
       <h1>
-        Your Appliance Broke?<br><span class="accent">Book Tonight</span> — We'll Call You at 8 AM</h1>
+        Your Appliance Broke?<br><span class="accent">Book Tonight</span> — We'll Call You at 7 AM</h1>
       <p class="lead">All appliance brands in Cincinnati &amp; surrounding suburbs</p>
       <ul class="hero-checks">
         <li><span class="diag-icon">✓</span>Licensed &amp; Insured</li>
@@ -1056,7 +1056,7 @@ header .logo-icon.logo-wide { height: 60px; filter: none; }
         
       </div>
       <div class="hero-dispatch">
-        <span class="dispatch-badge on-dark"><span class="live-dot"></span>Online booking open 24/7 &nbsp;·&nbsp; Callback from 8 AM</span>
+        <span class="dispatch-badge on-dark"><span class="live-dot"></span>Online booking open 24/7 &nbsp;·&nbsp; Callback from 7 AM</span>
       </div>
       <div class="hero-stats">
         <div class="hero-stat"><strong>15+</strong><span>Years Experience</span></div>
@@ -1067,11 +1067,11 @@ header .logo-icon.logo-wide { height: 60px; filter: none; }
     </div>
     <div class="booking-card" id="book">
       <h3>Book a Repair</h3>
-      <p class="sub">📞 We'll call you at 8 AM to confirm your appointment.</p>
+      <p class="sub">📞 We'll call you at 7 AM to confirm your appointment.</p>
       <form id="bookForm" action="https://formspree.io/f/mqejlbeq" method="POST">
         <input type="text" name="website" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0" aria-hidden="true">
         <input type="hidden" name="market" value="Cincinnati">
-        <input type="hidden" name="_subject" value="AFTER-HOURS booking — CINCINNATI (call at 8 AM)">
+        <input type="hidden" name="_subject" value="AFTER-HOURS booking — CINCINNATI (call at 7 AM)">
         <input type="hidden" name="source" value="after-hours /book">
         <div class="form-group">
           <label>Your Name</label>
@@ -1113,12 +1113,12 @@ header .logo-icon.logo-wide { height: 60px; filter: none; }
             <label>Time Window</label>
             <select name="time_window" id="timeWindow" required>
               <option value="">Select a window...</option>
-              <option>8:00 AM – 10:00 AM</option>
-              <option>10:00 AM – 12:00 PM</option>
-              <option>12:00 PM – 2:00 PM</option>
-              <option>2:00 PM – 4:00 PM</option>
-              <option>4:00 PM – 6:00 PM</option>
-              <option>6:00 PM – 8:00 PM</option>
+              <option>7:00 AM – 9:00 AM</option>
+              <option>9:00 AM – 11:00 AM</option>
+              <option>11:00 AM – 1:00 PM</option>
+              <option>1:00 PM – 3:00 PM</option>
+              <option>3:00 PM – 5:00 PM</option>
+              <option>5:00 PM – 7:00 PM</option>
             </select>
           </div>
         </div>
@@ -1375,7 +1375,7 @@ header .logo-icon.logo-wide { height: 60px; filter: none; }
       <div class="trust-item"><h4>15+</h4><p>Years Experience</p></div>
       <div class="trust-item"><h4>All</h4><p>Major Brands</p></div>
       <div class="trust-item"><h4>90</h4><p>Day Repair Warranty</p></div>
-      <div class="trust-item"><h4>8 AM</h4><p>Callback Next Morning</p></div>
+      <div class="trust-item"><h4>7 AM</h4><p>Callback Next Morning</p></div>
     </div>
   </div>
 </section>
@@ -1643,7 +1643,7 @@ header .logo-icon.logo-wide { height: 60px; filter: none; }
     <h2>Broken Appliance? Don't Wait.</h2>
     <p>Same-day service available across Greater Cincinnati. Call now or book online.</p>
     <a href="#book" class="btn-primary">📅 Book Your Repair Online</a>
-    <div style="margin-top:18px;"><span class="dispatch-badge on-dark"><span class="live-dot"></span>Online booking open 24/7 &nbsp;·&nbsp; Callback from 8 AM</span></div>
+    <div style="margin-top:18px;"><span class="dispatch-badge on-dark"><span class="live-dot"></span>Online booking open 24/7 &nbsp;·&nbsp; Callback from 7 AM</span></div>
   </div>
 </section>
 
@@ -1679,9 +1679,9 @@ header .logo-icon.logo-wide { height: 60px; filter: none; }
       <div class="footer-col">
         <h5>Contact</h5>
         <ul>
-          <li>📞 (513) 586-5419 (8 AM – 5 PM)</li>
+          <li>📞 (513) 586-5419 (Mon–Sat 7 AM – 7 PM)</li>
           <li>📍 Greater Cincinnati, OH</li>
-          <li>🕐 Phone: 8 AM – 5 PM daily · Online booking 24/7</li>
+          <li>🕐 Phone: Mon–Sat 7 AM – 7 PM · Online booking 24/7</li>
         </ul>
       </div>
     </div>
@@ -1958,7 +1958,7 @@ document.querySelectorAll('a[href^="#"]').forEach(a => {
 (function(){
   function etHour(){try{var p=new Intl.DateTimeFormat('en-US',{timeZone:'America/New_York',hour:'numeric',hour12:false}).formatToParts(new Date());for(var i=0;i<p.length;i++){if(p[i].type==='hour')return parseInt(p[i].value,10)%24;}}catch(e){}return new Date().getHours();}
   function render(){var h=etHour(),el=document.getElementById('heroCall');if(!el)return;
-    if(h>=8&&h<12)el.innerHTML='📞 Call Before 12 PM for Same-Day Repair — (513) 586-5419';else if(h>=12&&h<17)el.innerHTML='📞 Call Before 5 PM for Same-Day Repair — (513) 586-5419';else el.innerHTML='📅 Book online now — we\'ll call you at 8 AM';}
+    if(h>=7&&h<15)el.innerHTML='📞 Call Before 3 PM for Same-Day Repair — (513) 586-5419';else if(h>=15&&h<19)el.innerHTML='📞 Call Before 7 PM — Get $25 Off — (513) 586-5419';else el.innerHTML='📅 Book online now — we\'ll call you at 7 AM';}
   render();setInterval(render,60000);
 })();
 </script>

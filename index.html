@@ -1137,12 +1137,12 @@ header .logo-icon.logo-wide { height: 60px; filter: none; }
             <label>Time Window</label>
             <select name="time_window" id="timeWindow" required>
               <option value="">Select a window...</option>
-              <option data-h="8">8:00 AM – 10:00 AM</option>
-              <option data-h="10">10:00 AM – 12:00 PM</option>
-              <option data-h="12">12:00 PM – 2:00 PM</option>
-              <option data-h="14">2:00 PM – 4:00 PM</option>
-              <option data-h="16">4:00 PM – 6:00 PM</option>
-              <option data-h="18">6:00 PM – 8:00 PM</option>
+              <option data-h="7">7:00 AM – 9:00 AM</option>
+              <option data-h="9">9:00 AM – 11:00 AM</option>
+              <option data-h="11">11:00 AM – 1:00 PM</option>
+              <option data-h="13">1:00 PM – 3:00 PM</option>
+              <option data-h="15">3:00 PM – 5:00 PM</option>
+              <option data-h="17">5:00 PM – 7:00 PM</option>
             </select>
           </div>
         </div>
@@ -1997,7 +1997,7 @@ document.querySelectorAll('a[href^="#"]').forEach(a => {
   }
   function addDays(iso, n) { var t = new Date(iso + 'T12:00:00Z'); t.setUTCDate(t.getUTCDate() + n); return t.toISOString().slice(0, 10); }
   var now = ny(), first = now.day;
-  if (now.h >= 18) first = addDays(first, 1);           // after the last window starts → tomorrow
+  if (now.h >= 17) first = addDays(first, 1);           // after the last window starts → tomorrow
   if (new Date(first + 'T12:00:00Z').getUTCDay() === 0) first = addDays(first, 1); // closed on Sundays
   d.min = first; d.max = addDays(now.day, 60); d.value = first;
   function sync() {
