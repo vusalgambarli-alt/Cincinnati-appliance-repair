@@ -1009,6 +1009,18 @@ header .logo-icon.logo-wide { height: 60px; filter: none; }
 .hero-checks li { display: flex; align-items: center; gap: 7px; white-space: nowrap; }
 .hero-checks strong { color: #5bc88a; font-weight: 700; }
 @media (max-width: 600px) { .hero-checks { gap: 8px 14px; font-size: 13px; } }
+
+/* Success popup: inline display:none was overriding .active */
+.form-msg.active { display: flex !important; }
+/* Sticky mobile call / book bar */
+.mobile-bar { display: none; }
+@media (max-width: 760px) {
+  .mobile-bar { display: flex; position: fixed; left: 0; right: 0; bottom: 0; z-index: 60; background: #0f1218; padding: 8px 10px calc(8px + env(safe-area-inset-bottom)); gap: 8px; box-shadow: 0 -4px 20px rgba(0,0,0,.25); }
+  .mobile-bar a { flex: 1; text-align: center; padding: 13px 8px; border-radius: 10px; font-weight: 700; font-size: 16px; text-decoration: none; font-family: 'Inter', sans-serif; }
+  .mobile-bar .mb-call { background: var(--primary); color: #fff; }
+  .mobile-bar .mb-book { background: #fff; color: var(--dark); }
+  body { padding-bottom: 76px; }
+}
 </style>
 
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "HomeAndConstructionBusiness", "@id": "https://cincinnati-appliancerepair.com/#business", "name": "Cincinnati Appliance Repair", "url": "https://cincinnati-appliancerepair.com/", "telephone": "+1-513-586-5419", "image": "https://cincinnati-appliancerepair.com/assets/logo.png", "logo": "https://cincinnati-appliancerepair.com/assets/logo.png", "priceRange": "$$", "description": "Same-day appliance repair for refrigerators, washers, dryers, dishwashers, ovens and microwaves across Greater Cincinnati.", "address": {"@type": "PostalAddress", "addressLocality": "Cincinnati", "addressRegion": "OH", "addressCountry": "US"}, "geo": {"@type": "GeoCoordinates", "latitude": 39.1031, "longitude": -84.512}, "areaServed": [{"@type": "City", "name": "Cincinnati"}, {"@type": "Place", "name": "Mason, OH"}, {"@type": "Place", "name": "West Chester, OH"}, {"@type": "Place", "name": "Fairfield, OH"}, {"@type": "Place", "name": "Hamilton, OH"}, {"@type": "Place", "name": "Blue Ash, OH"}, {"@type": "Place", "name": "Loveland, OH"}, {"@type": "Place", "name": "Milford, OH"}, {"@type": "Place", "name": "Norwood, OH"}, {"@type": "Place", "name": "Montgomery, OH"}, {"@type": "Place", "name": "Sharonville, OH"}, {"@type": "Place", "name": "Anderson Township, OH"}, {"@type": "Place", "name": "Hyde Park, OH"}], "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"], "opens": "07:00", "closes": "19:00"}], "parentOrganization": {"@type": "Organization", "name": "Proliance Appliance Repair LLC"}, "hasOfferCatalog": {"@type": "OfferCatalog", "name": "Appliance Repair Services", "itemListElement": [{"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Refrigerator Repair", "url": "https://cincinnati-appliancerepair.com/refrigerator-repair/"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Washer Repair", "url": "https://cincinnati-appliancerepair.com/washer-repair/"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Dryer Repair", "url": "https://cincinnati-appliancerepair.com/dryer-repair/"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Dishwasher Repair", "url": "https://cincinnati-appliancerepair.com/dishwasher-repair/"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Oven & Range Repair", "url": "https://cincinnati-appliancerepair.com/oven-range-repair/"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Microwave Repair", "url": "https://cincinnati-appliancerepair.com/microwave-repair/"}}]}}</script>
@@ -2083,5 +2095,6 @@ document.querySelectorAll('a[href^="#"]').forEach(a => {
   render();setInterval(render,60000);
 })();
 </script>
+<div class="mobile-bar"><a href="tel:+15135865419" class="mb-call">📞 Call Now</a><a href="#book" class="mb-book">📅 Book Online</a></div>
 </body>
 </html>
