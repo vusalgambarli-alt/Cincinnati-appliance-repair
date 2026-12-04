@@ -92,3 +92,5 @@ footer p{color:var(--gray-300)}
 .mb-call{background:var(--primary);color:#fff}
 .mb-book{background:#fff;color:var(--dark)}
 body{padding-bottom:76px}}
+
+@media(max-width:760px){.mobile-bar{transform:translateY(110%);transition:transform .3s ease}.mobile-bar.show{transform:translateY(0)}}
