@@ -1,0 +1,76 @@
+{
+ "slug": "samsung-rs265tdrs-freezer-not-cold-norwood",
+ "ref": "",
+ "title": "Samsung Freezer Not Cold Enough: Water Freezes, Ice Cream Melts (RS265TDRS, Norwood OH)",
+ "seo_title": "Samsung Freezer Not Cold, Ice Cream Melting (RS265TDRS) | Norwood, OH",
+ "short": "Samsung RS265TDRS freezer not cold enough",
+ "desc": "A Norwood homeowner's Samsung side-by-side (RS265TDRS) froze water but melted ice cream. The cause was a failed freezer evaporator fan. Here is what we found and how we fixed it.",
+ "repair_date": "2026-11-28",
+ "published": "2026-12-03",
+ "city": "Norwood",
+ "zip": "45212",
+ "appliance": "Refrigerator",
+ "brand": "Samsung",
+ "model": "RS265TDRS",
+ "product_name": "Samsung RS265TDRS side-by-side refrigerator",
+ "card_title": "Samsung Freezer Not Cold Enough: Water Freezes, Ice Cream Melts",
+ "card_text": "The freezer still made ice, but ice cream turned soft. The cause was a failed freezer evaporator fan.",
+ "photos": [
+  {
+   "file": "samsung-rs265tdrs-side-by-side-norwood.webp",
+   "alt": "Samsung RS265TDRS stainless side-by-side refrigerator in a Norwood, Ohio kitchen",
+   "caption": "The customer's Samsung side-by-side, photographed by our technician on site.",
+   "card_alt": "Samsung side-by-side refrigerator repaired in Norwood, OH"
+  },
+  {
+   "file": "samsung-rs265tdrs-model-label.webp",
+   "alt": "Samsung RS265TDRS refrigerator model and rating label",
+   "caption": "Rating label showing the model (RS265TDRS) and the July 2011 manufacture date. Serial number blurred."
+  }
+ ],
+ "sections": [
+  {
+   "h": "The problem",
+   "html": "<p>A homeowner in Norwood called us about their Samsung side-by-side refrigerator. The freezer was still freezing water, but ice cream kept turning soft. The fresh-food side seemed fine, so it was not obvious that anything was seriously wrong.</p>\n{photo:0}"
+  },
+  {
+   "h": "Why water freezes but ice cream melts",
+   "html": "<p>This symptom confuses a lot of people. Water freezes at 32°F, but ice cream needs a freezer close to 0°F to stay firm. A freezer that has drifted up into the 20s will still turn water into ice, while ice cream softens and frozen food slowly loses quality. So \"it still makes ice\" does not mean the freezer is working properly.</p>"
+  },
+  {
+   "h": "The model",
+   "html": "<p>The unit was a Samsung <strong>RS265TDRS</strong> side-by-side, manufactured in July 2011 according to its rating label. That made it about 15 years old.</p>\n{photo:1}"
+  },
+  {
+   "h": "What our technician found",
+   "html": "<p>Our technician traced the problem to a failed <strong>freezer evaporator fan</strong>. That fan pulls air across the cold evaporator coil behind the freezer back panel and pushes it through the freezer. When it stops, the coil still gets cold, but the cold air no longer circulates, so the freezer slowly warms up even though the compressor is running.</p>"
+  },
+  {
+   "h": "The fix",
+   "html": "<p>We replaced the freezer evaporator fan motor and confirmed airflow through the freezer vents. The compressor and sealed system were working, so there was no need for an expensive sealed-system repair or a new refrigerator.</p>"
+  },
+  {
+   "h": "Signs your evaporator fan may be failing",
+   "html": "<ul class=\"list\">\n<li>Ice cream or frozen food softer than usual, even though ice still forms</li>\n<li>No air coming from the freezer vents when you press the door switch</li>\n<li>A squealing, chirping or growling noise from the back of the freezer</li>\n<li>On side-by-side models, the fresh-food section slowly warming as well</li>\n</ul>"
+  },
+  {
+   "h": "Is it worth repairing a 15-year-old refrigerator?",
+   "html": "<p>Often, yes. A fan, relay or defrost repair costs a fraction of a new side-by-side, and if the compressor is healthy the refrigerator can keep running for years. Sealed-system failures are different, and that is where our technician will tell you honestly if replacement makes more sense.</p>"
+  },
+  {
+   "h": "What you can check first",
+   "html": "<ol class=\"list\">\n<li>Make sure the freezer temperature setting was not changed (0°F is the usual target).</li>\n<li>Check that the vents inside the freezer are not blocked by food.</li>\n<li>Open the freezer door, press the door switch, and listen and feel for air from the vents.</li>\n<li>Vacuum the condenser coils if they are dusty.</li>\n</ol>\n<p>If ice cream is still soft after these checks, call us at <a href=\"tel:{TEL}\">{PHONE}</a> or <a href=\"/#book\">book online</a>. We serve <a href=\"/areas/norwood-oh/\">Norwood</a> and all of Greater Cincinnati. More on <a href=\"/refrigerator-repair/\">refrigerator repair</a> and <a href=\"/brands/samsung-appliance-repair/\">Samsung appliance repair</a>.</p>"
+  }
+ ],
+ "related": [
+  [
+   "Refrigerator not cooling",
+   "/guides/refrigerator-not-cooling/"
+  ],
+  [
+   "All repair guides",
+   "/guides/"
+  ]
+ ],
+ "own_cta": true
+}

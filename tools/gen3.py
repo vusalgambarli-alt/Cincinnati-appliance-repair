@@ -1,74 +1,133 @@
 exec(open('tools/gen2.py').read())
+# Recent Repairs blog. Every post is one JSON file in blog/posts/ (see tools/BLOG.md for the format).
+# Photos live in blog/img/. A photo that is not there yet (waiting for tools/fetch_blog_photos.py) is left out;
+# a post with no photo at all is not published yet.
+import glob, datetime, re
 
-POST = dict(
- slug='samsung-rs265tdrs-freezer-not-cold-norwood',
- title='Samsung Freezer Not Cold Enough: Water Freezes, Ice Cream Melts (RS265TDRS, Norwood OH)',
- short='Samsung RS265TDRS freezer not cold enough',
- date='2026-11-28',
- desc='A Norwood homeowner\'s Samsung side-by-side (RS265TDRS) froze water but melted ice cream. The cause was a failed freezer evaporator fan. Here is what we found and how we fixed it.',
-)
-img1='/blog/img/samsung-rs265tdrs-side-by-side-norwood.webp'
-img2='/blog/img/samsung-rs265tdrs-model-label.webp'
-body=f'''<section><div class="container" style="max-width:820px">
-<p style="color:var(--gray-700);font-size:14px">Repair date: November 28, 2026 · Norwood, OH (45212) · Refrigerator repair</p>
+APP_PATH = {v: f'/{k}/' for k, v in APP.items()}
 
-<h2>The problem</h2>
-<p>A homeowner in Norwood called us about their Samsung side-by-side refrigerator. The freezer was still freezing water, but ice cream kept turning soft. The fresh-food side seemed fine, so it was not obvious that anything was seriously wrong.</p>
-<figure style="margin:18px 0"><img src="{img1}" alt="Samsung RS265TDRS stainless side-by-side refrigerator in a Norwood, Ohio kitchen" width="960" height="1280" loading="lazy" style="width:100%;max-width:420px;height:auto;border-radius:10px;display:block"><figcaption style="font-size:13px;color:var(--gray-700);margin-top:6px">The customer's Samsung side-by-side, photographed by our technician on site.</figcaption></figure>
 
-<h2>Why water freezes but ice cream melts</h2>
-<p>This symptom confuses a lot of people. Water freezes at 32°F, but ice cream needs a freezer close to 0°F to stay firm. A freezer that has drifted up into the 20s will still turn water into ice, while ice cream softens and frozen food slowly loses quality. So "it still makes ice" does not mean the freezer is working properly.</p>
+def _date(s):
+    return datetime.date.fromisoformat(s)
 
-<h2>The model</h2>
-<p>The unit was a Samsung <strong>RS265TDRS</strong> side-by-side, manufactured in July 2011 according to its rating label. That made it about 15 years old.</p>
-<figure style="margin:18px 0"><img src="{img2}" alt="Samsung RS265TDRS refrigerator model and rating label" width="960" height="1280" loading="lazy" style="width:100%;max-width:420px;height:auto;border-radius:10px;display:block"><figcaption style="font-size:13px;color:var(--gray-700);margin-top:6px">Rating label showing the model (RS265TDRS) and the July 2011 manufacture date. Serial number blurred.</figcaption></figure>
 
-<h2>What our technician found</h2>
-<p>Our technician traced the problem to a failed <strong>freezer evaporator fan</strong>. That fan pulls air across the cold evaporator coil behind the freezer back panel and pushes it through the freezer. When it stops, the coil still gets cold, but the cold air no longer circulates, so the freezer slowly warms up even though the compressor is running.</p>
+def _nice(s):
+    d = _date(s)
+    return f'{d.strftime("%B")} {d.day}, {d.year}'
 
-<h2>The fix</h2>
-<p>We replaced the freezer evaporator fan motor and confirmed airflow through the freezer vents. The compressor and sealed system were working, so there was no need for an expensive sealed-system repair or a new refrigerator.</p>
 
-<h2>Signs your evaporator fan may be failing</h2>
-<ul class="list">
-<li>Ice cream or frozen food softer than usual, even though ice still forms</li>
-<li>No air coming from the freezer vents when you press the door switch</li>
-<li>A squealing, chirping or growling noise from the back of the freezer</li>
-<li>On side-by-side models, the fresh-food section slowly warming as well</li>
-</ul>
+def _short_date(s):
+    d = _date(s)
+    return f'{d.strftime("%b")} {d.day}, {d.year}'
 
-<h2>Is it worth repairing a 15-year-old refrigerator?</h2>
-<p>Often, yes. A fan, relay or defrost repair costs a fraction of a new side-by-side, and if the compressor is healthy the refrigerator can keep running for years. Sealed-system failures are different, and that is where our technician will tell you honestly if replacement makes more sense.</p>
 
-<h2>What you can check first</h2>
-<ol class="list">
-<li>Make sure the freezer temperature setting was not changed (0°F is the usual target).</li>
-<li>Check that the vents inside the freezer are not blocked by food.</li>
-<li>Open the freezer door, press the door switch, and listen and feel for air from the vents.</li>
-<li>Vacuum the condenser coils if they are dusty.</li>
-</ol>
-<p>If ice cream is still soft after these checks, call us at <a href="tel:{TEL}">{PHONE}</a> or <a href="/#book">book online</a>. We serve <a href="/areas/norwood-oh/">Norwood</a> and all of Greater Cincinnati. More on <a href="/refrigerator-repair/">refrigerator repair</a> and <a href="/brands/samsung-appliance-repair/">Samsung appliance repair</a>.</p>
-</div></section>
-<section class="alt"><div class="container">
-{links_block("Related guides", [("Refrigerator not cooling","/guides/refrigerator-not-cooling/"),("All repair guides","/guides/"),("More recent repairs","/blog/")])}
-</div></section>'''
-p=f'/blog/{POST["slug"]}/'
-art={"@context":"https://schema.org","@type":"Article","headline":POST['title'],"description":POST['desc'],"image":[SITE+img1,SITE+img2],"datePublished":"2026-12-03","dateModified":"2026-12-03","author":{"@type":"Organization","name":"Cincinnati Appliance Repair"},"publisher":{"@id":BUSINESS_ID},"mainEntityOfPage":SITE+p,"about":{"@type":"Product","name":"Samsung RS265TDRS side-by-side refrigerator","brand":{"@type":"Brand","name":"Samsung"}}}
-paths.append(page(p, 'Samsung Freezer Not Cold, Ice Cream Melting (RS265TDRS) | Norwood, OH', POST['desc'], e(POST['title']), 'A real repair from our technicians in Norwood, Ohio.', body, [H,('Recent Repairs','/blog/'),(POST['short'],p)], [art], appliance='Refrigerator'))
+def _area_path(city):
+    p = f'/areas/{city.lower().replace(" ", "-")}-oh/'
+    return p if os.path.exists('.' + p + 'index.html') else None
 
-hub=f'''<section><div class="container">
+
+def _brand_path(brand):
+    if not brand:
+        return None
+    p = f'/brands/{brand.lower().replace(" ", "-")}-appliance-repair/'
+    return p if os.path.exists('.' + p + 'index.html') else None
+
+
+POSTS = []
+for f in sorted(glob.glob('blog/posts/*.json')):
+    P = json.load(open(f, encoding='utf8'))
+    P['photos'] = [x for x in P.get('photos', []) if os.path.exists('blog/img/' + x['file'])]
+    if not P['photos']:
+        print('skip (no photo yet):', f)
+        continue
+    POSTS.append(P)
+POSTS.sort(key=lambda P: (P['repair_date'], P['slug']), reverse=True)
+
+
+def _figure(x):
+    w, h = x.get('width', 960), x.get('height', 1280)
+    return (f'<figure style="margin:18px 0"><img src="/blog/img/{x["file"]}" alt="{e(x["alt"])}" width="{w}" height="{h}" loading="lazy" '
+            f'style="width:100%;max-width:420px;height:auto;border-radius:10px;display:block">'
+            f'<figcaption style="font-size:13px;color:var(--gray-700);margin-top:6px">{e(x.get("caption", ""))}</figcaption></figure>')
+
+
+for P in POSTS:
+    p = f'/blog/{P["slug"]}/'
+    area = _area_path(P['city'])
+    svc = APP_PATH.get(P['appliance'])
+    brand = _brand_path(P.get('brand'))
+    out = ''
+    for s in P['sections']:
+        part = f'\n<h2>{e(s["h"])}</h2>\n{s["html"]}\n'
+        for i, x in enumerate(P['photos']):
+            part = part.replace('{photo:%d}' % i, _figure(x))
+        part = re.sub(r'\{photo:\d+\}', '', part)  # photo not available
+        out += part.replace('{PHONE}', PHONE).replace('{TEL}', TEL)
+    # closing call to action with internal links
+    links = []
+    if area:
+        links.append(f'We serve <a href="{area}">{e(P["city"])}</a> and all of Greater Cincinnati.')
+    else:
+        links.append('We serve all of <a href="/areas/">Greater Cincinnati</a>.')
+    more = []
+    if svc:
+        more.append(f'<a href="{svc}">{e(P["appliance"].lower())} repair</a>')
+    if brand:
+        more.append(f'<a href="{brand}">{e(P["brand"])} appliance repair</a>')
+    if more:
+        links.append('More on ' + ' and '.join(more) + '.')
+    if not P.get('own_cta'):
+        out += f'<p>Need help with the same problem? Call us at <a href="tel:{TEL}">{PHONE}</a> or <a href="/#book">book online</a>. ' + ' '.join(links) + '</p>\n'
+    body = (f'<section><div class="container" style="max-width:820px">\n'
+            f'<p style="color:var(--gray-700);font-size:14px">Repair date: {_nice(P["repair_date"])} · {e(P["city"])}, OH ({e(P["zip"])}) · {e(P["appliance"])} repair</p>\n'
+            f'{out}</div></section>\n'
+            f'<section class="alt"><div class="container">\n'
+            + links_block("Related guides", [tuple(x) for x in P.get('related', [])] + [("More recent repairs", "/blog/")]) +
+            '\n</div></section>')
+    art = {"@context": "https://schema.org", "@type": "Article", "headline": P['title'], "description": P['desc'],
+           "image": [SITE + '/blog/img/' + x['file'] for x in P['photos']],
+           "datePublished": P['published'], "dateModified": P.get('modified', P['published']),
+           "author": {"@type": "Organization", "name": "Cincinnati Appliance Repair"}, "publisher": {"@id": BUSINESS_ID},
+           "mainEntityOfPage": SITE + p}
+    if P.get('product_name'):
+        art["about"] = {"@type": "Product", "name": P['product_name']}
+        if P.get('brand'):
+            art["about"]["brand"] = {"@type": "Brand", "name": P['brand']}
+    paths.append(page(p, P['seo_title'], P['desc'], e(P['title']), f'A real repair from our technicians in {e(P["city"])}, Ohio.', body,
+                      [H, ('Recent Repairs', '/blog/'), (P['short'], p)], [art], appliance=P['appliance'] if P['appliance'] in APP.values() else None))
+
+
+def _cover(P):
+    return next((x for x in P['photos'] if x.get('cover')), P['photos'][0])
+
+
+cards = ''.join(
+    f'<a class="post-card" href="/blog/{P["slug"]}/"><div class="post-thumb"><img src="/blog/img/{_cover(P)["file"]}" alt="{e(_cover(P).get("card_alt", _cover(P)["alt"]))}" loading="lazy"></div>'
+    f'<div class="post-body"><div class="post-meta">{_short_date(P["repair_date"])} · {e(P["city"])}, OH · {e(P["appliance"])}</div>'
+    f'<h3>{e(P["card_title"])}</h3><p>{e(P["card_text"])}</p><span class="post-more">Read the repair →</span></div></a>\n'
+    for P in POSTS)
+hub = f'''<section><div class="container">
 <p style="max-width:720px">Real jobs from our technicians across Greater Cincinnati: what broke, why, and how we fixed it. Customer details are kept private.</p>
 <div class="post-grid">
-<a class="post-card" href="{p}"><div class="post-thumb"><img src="{img1}" alt="Samsung side-by-side refrigerator repaired in Norwood, OH" loading="lazy"></div><div class="post-body"><div class="post-meta">Nov 28, 2026 · Norwood, OH · Refrigerator</div><h3>Samsung Freezer Not Cold Enough: Water Freezes, Ice Cream Melts</h3><p>The freezer still made ice, but ice cream turned soft. The cause was a failed freezer evaporator fan.</p><span class="post-more">Read the repair →</span></div></a>
-</div>
+{cards}</div>
 </div></section>'''
-paths.append(page('/blog/','Recent Appliance Repairs in Cincinnati | Cincinnati Appliance Repair','Real appliance repairs from our technicians across Greater Cincinnati: the problem, the cause and the fix.',
-  'Recent <span class="accent">Repairs</span>','Real jobs from our technicians across Greater Cincinnati.', hub, [H,('Recent Repairs','/blog/')]))
-open('tools/paths.json','w').write(json.dumps(paths))
-print(len(paths))
+paths.append(page('/blog/', 'Recent Appliance Repairs in Cincinnati | Cincinnati Appliance Repair', 'Real appliance repairs from our technicians across Greater Cincinnati: the problem, the cause and the fix.',
+                  'Recent <span class="accent">Repairs</span>', 'Real jobs from our technicians across Greater Cincinnati.', hub, [H, ('Recent Repairs', '/blog/')]))
+
+# home page: the 3 newest posts between the RECENT-POSTS markers
+home_cards = ''.join(f'''      <a href="/blog/{P["slug"]}/" style="display:flex;flex-direction:column;background:#fff;border:1px solid var(--gray-300);border-radius:14px;overflow:hidden;text-decoration:none;color:inherit">
+        <div style="aspect-ratio:4/3;overflow:hidden"><img src="/blog/img/{_cover(P)["file"]}" alt="{e(_cover(P).get("card_alt", _cover(P)["alt"]))}" loading="lazy" style="width:100%;height:100%;object-fit:cover;object-position:center 30%;display:block"></div>
+        <div style="padding:18px 20px 20px"><div style="font-size:12px;color:var(--gray-500);text-transform:uppercase;letter-spacing:.04em;font-weight:600;margin-bottom:8px">{e(P["city"])}, OH · {e(P["appliance"])}</div><h3 style="font-size:18px;line-height:1.3;margin-bottom:8px">{e(P["card_title"])}</h3><span style="color:var(--primary);font-weight:700;font-size:14px">Read the repair →</span></div>
+      </a>
+''' for P in POSTS[:3])
+_home = open('index.html', encoding='utf8').read()
+_new = re.sub(r'(<!-- RECENT-POSTS:START -->\n).*?(\s*<!-- RECENT-POSTS:END -->)', lambda m: m.group(1) + home_cards.rstrip('\n') + m.group(2), _home, flags=re.S)
+if _new != _home:
+    open('index.html', 'w', encoding='utf8').write(_new)
+
+open('tools/paths.json', 'w').write(json.dumps(paths))
+print(len(paths), 'pages,', len(POSTS), 'posts')
 
 # sitemap
-SITE='https://cincinnati-appliancerepair.com'
-import datetime
-_all=['/']+paths
-open('sitemap.xml','w').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+''.join(f'  <url><loc>{SITE}{x}</loc><lastmod>{datetime.date.today()}</lastmod></url>\n' for x in _all)+'</urlset>\n')
+_all = ['/'] + paths
+open('sitemap.xml', 'w').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ''.join(f'  <url><loc>{SITE}{x}</loc><lastmod>{datetime.date.today()}</lastmod></url>\n' for x in _all) + '</urlset>\n')

@@ -10,12 +10,13 @@ python3 tools/gen3.py
 
 - `gen.py`: shared page template, services, brands, areas (cities), header/footer, booking form section, mobile Call/Book bar
 - `gen2.py`: repair guides (error codes and common problems), pricing and about pages
-- `gen3.py`: Recent Repairs blog (`/blog/`) and the sitemap
+- `gen3.py`: Recent Repairs blog (`/blog/`, posts from `blog/posts/*.json`), home-page recent-repair cards and the sitemap
+- `fetch_blog_photos.py`: downloads new blog photos from the CRM, blurs serials, strips EXIF/GPS, saves WebP
 - `form_tpl.html`: the booking form copied from `index.html`. If the home page form changes, copy it here again.
 - `paths.json`: list of generated pages (written by the scripts)
 
 CSS (`assets/site.css`) and JS (`assets/booking.js`) links get a content-hash `?v=` so browsers reload them after changes.
 
-To add a blog post: add the post to `gen3.py` (photos go in `blog/img/` as .webp with no EXIF/GPS, serial numbers blurred, no customer name or street address), add its card to the `/blog/` hub and to the home page between `<!-- RECENT-POSTS:START -->` and `<!-- RECENT-POSTS:END -->`, then run `python3 tools/gen3.py`.
+To add a blog post: add one JSON file to `blog/posts/` — see `tools/BLOG.md`. The deploy workflow fetches the photos from the CRM (`fetch_blog_photos.py`, needs the `BLOG_PHOTO_TOKEN` repo secret), runs `gen3.py` and commits the result.
 
 `instagram/`: HTML templates used to render Proliance Instagram posts (1080x1350) with Playwright. Photos are not included.
