@@ -136,6 +136,82 @@ CITIES = [
   body='Anderson Township on Cincinnati\'s east side is one of the largest areas we cover. Families here keep their laundry and kitchen appliances busy, and we keep them running.'),
  dict(slug='hyde-park-cincinnati', name='Hyde Park', county='Cincinnati, Hamilton County', zips='45208', near=['Oakley','Mount Lookout','Norwood','Mariemont'],
   body='Hyde Park\'s older homes often have premium built-in appliances and tight kitchens. We repair Sub-Zero, Viking, Bosch, KitchenAid and every other major brand.'),
+ dict(slug='cincinnati-oh', name='Cincinnati', county='Hamilton County', zips='', near=['Norwood', 'Hyde Park', 'Oakley', 'Clifton'],
+  body='Cincinnati is the center of our service area. Our technicians work in every part of the city, from hillside homes and older row houses to new apartments and condos.'),
+ dict(slug='springdale-oh', name='Springdale', county='Hamilton County', zips='45246', near=['Forest Park', 'Glendale', 'Sharonville', 'Fairfield'],
+  body='Springdale homeowners and renters call us for refrigerators, washers, dryers, dishwashers and ovens.'),
+ dict(slug='forest-park-oh', name='Forest Park', county='Hamilton County', zips='45240', near=['Springdale', 'Greenhills', 'Fairfield', 'Colerain Township'],
+  body='We repair appliances in Forest Park homes, from established neighborhoods to newer ones.'),
+ dict(slug='oakley-cincinnati', name='Oakley', county='Cincinnati, Hamilton County', zips='45209', near=['Hyde Park', 'Norwood', 'Madisonville', 'Mariemont'],
+  body='Oakley has many older homes with updated kitchens and basement laundry rooms. Our technicians are used to working in them.'),
+ dict(slug='clifton-cincinnati', name='Clifton', county='Cincinnati, Hamilton County', zips='45220', near=['Northside', 'Norwood', 'Cincinnati'],
+  body='Clifton has historic homes and many apartments near the university. We repair older appliances and the newest models alike.'),
+ dict(slug='mariemont-oh', name='Mariemont', county='Hamilton County', zips='45227', near=['Terrace Park', 'Oakley', 'Madeira', 'Newtown'],
+  body='Mariemont\'s historic homes often have tight kitchens and basement laundry. We work carefully in both.'),
+ dict(slug='madeira-oh', name='Madeira', county='Hamilton County', zips='45243', near=['Indian Hill', 'Kenwood', 'Montgomery', 'Mariemont'],
+  body='Madeira families call us for washers that won\'t drain, dryers that won\'t heat and refrigerators that stopped cooling.'),
+ dict(slug='wyoming-oh', name='Wyoming', county='Hamilton County', zips='45215', near=['Reading', 'Glendale', 'Springdale', 'Evendale'],
+  body='Wyoming has many older homes with updated kitchens. We repair premium brands and everyday appliances alike.'),
+ dict(slug='reading-oh', name='Reading', county='Hamilton County', zips='45215', near=['Wyoming', 'Evendale', 'Norwood', 'Deer Park'],
+  body='We cover Reading for refrigerator, washer, dryer, dishwasher and oven repair.'),
+ dict(slug='deer-park-oh', name='Deer Park', county='Hamilton County', zips='45236', near=['Kenwood', 'Blue Ash', 'Madeira', 'Reading'],
+  body='We repair appliances in Deer Park homes and apartments.'),
+ dict(slug='kenwood-oh', name='Kenwood', county='Hamilton County', zips='45236', near=['Madeira', 'Montgomery', 'Blue Ash', 'Deer Park'],
+  body='Kenwood homes often have premium built-in appliances. We repair Sub-Zero, Viking, Bosch, KitchenAid and every other major brand.'),
+ dict(slug='indian-hill-oh', name='Indian Hill', county='Hamilton County', zips='45243', near=['Madeira', 'Kenwood', 'Terrace Park', 'Camp Dennison'],
+  body='Indian Hill homes often have high-end built-in refrigerators, ranges and wall ovens. Our technicians repair them with care.'),
+ dict(slug='terrace-park-oh', name='Terrace Park', county='Hamilton County', zips='45174', near=['Mariemont', 'Milford', 'Indian Hill', 'Newtown'],
+  body='We repair appliances in Terrace Park homes along the Little Miami River.'),
+ dict(slug='newtown-oh', name='Newtown', county='Hamilton County', zips='45244', near=['Anderson Township', 'Mariemont', 'Terrace Park'],
+  body='Newtown homeowners get the same fast service as the rest of Greater Cincinnati.'),
+ dict(slug='amberley-village-oh', name='Amberley Village', county='Hamilton County', zips='45237', near=['Roselawn', 'Golf Manor', 'Blue Ash', 'Reading'],
+  body='Amberley Village homes often have premium kitchens and laundry. We repair every major brand.'),
+ dict(slug='cheviot-oh', name='Cheviot', county='Hamilton County', zips='45211', near=['Green Township', 'Westwood', 'Delhi Township'],
+  body='We cover Cheviot for every major household appliance and brand.'),
+ dict(slug='delhi-township-oh', name='Delhi Township', county='Hamilton County', zips='45233, 45238', near=['Green Township', 'Cheviot', 'Price Hill'],
+  body='Delhi Township families call us for refrigerators, washers, dryers, dishwashers and ovens.'),
+ dict(slug='green-township-oh', name='Green Township', county='Hamilton County', zips='45247, 45248', near=['Cheviot', 'Delhi Township', 'Colerain Township'],
+  body='Green Township is one of the larger communities we serve on the west side. We repair every major appliance here.'),
+ dict(slug='colerain-township-oh', name='Colerain Township', county='Hamilton County', zips='45239, 45251, 45252', near=['Forest Park', 'Mount Healthy', 'Green Township'],
+  body='Colerain Township has many established homes with busy laundry rooms and kitchens, and we keep them running.'),
+ dict(slug='symmes-township-oh', name='Symmes Township', county='Hamilton County', zips='45140, 45249', near=['Loveland', 'Montgomery', 'Blue Ash'],
+  body='Symmes Township homeowners count on us for built-in refrigerators, wall ovens, dishwashers and laundry.'),
+ dict(slug='sycamore-township-oh', name='Sycamore Township', county='Hamilton County', zips='45236, 45242', near=['Kenwood', 'Blue Ash', 'Montgomery', 'Deer Park'],
+  body='We repair appliances across Sycamore Township for homeowners and renters.'),
+ dict(slug='evendale-oh', name='Evendale', county='Hamilton County', zips='45241', near=['Sharonville', 'Glendale', 'Reading', 'Blue Ash'],
+  body='We cover Evendale for refrigerator, washer, dryer, dishwasher and oven repair.'),
+ dict(slug='glendale-oh', name='Glendale', county='Hamilton County', zips='45246', near=['Springdale', 'Evendale', 'Wyoming', 'Sharonville'],
+  body='Glendale\'s historic homes often have basement laundry and older dryer vent runs. We repair washers, dryers and every kitchen appliance.'),
+ dict(slug='springfield-township-oh', name='Springfield Township', county='Hamilton County', zips='45231', near=['Mount Healthy', 'Greenhills', 'North College Hill'],
+  body='Springfield Township homeowners call us for appliance repair on every major brand.'),
+ dict(slug='harrison-oh', name='Harrison', county='Hamilton County', zips='45030', near=['Cleves', 'Green Township'],
+  body='We repair appliances in Harrison and the western edge of Hamilton County.'),
+ dict(slug='cleves-oh', name='Cleves', county='Hamilton County', zips='45002', near=['Harrison', 'Delhi Township', 'Green Township'],
+  body='We cover Cleves and nearby communities along the Ohio River.'),
+ dict(slug='north-college-hill-oh', name='North College Hill', county='Hamilton County', zips='45239', near=['Mount Healthy', 'Springfield Township', 'Colerain Township'],
+  body='We repair appliances in North College Hill homes and apartments.'),
+ dict(slug='mount-healthy-oh', name='Mount Healthy', county='Hamilton County', zips='45231', near=['North College Hill', 'Springfield Township', 'Greenhills'],
+  body='Mount Healthy homeowners get fast, honest appliance repair for every major brand.'),
+ dict(slug='greenhills-oh', name='Greenhills', county='Hamilton County', zips='45218', near=['Forest Park', 'Springfield Township', 'Mount Healthy'],
+  body='We cover Greenhills for every major household appliance.'),
+ dict(slug='batavia-oh', name='Batavia', county='Clermont County', zips='45103', near=['Milford', 'Amelia', 'Bethel', 'Goshen'],
+  body='We repair appliances in Batavia, the Clermont County seat, and nearby communities.'),
+ dict(slug='goshen-oh', name='Goshen', county='Clermont County', zips='45122', near=['Milford', 'Loveland', 'Batavia'],
+  body='Goshen homeowners call us for refrigerators, washers, dryers, dishwashers and ovens.'),
+ dict(slug='lebanon-oh', name='Lebanon', county='Warren County', zips='45036', near=['Mason', 'South Lebanon', 'Maineville'],
+  body='We serve Lebanon, the Warren County seat, with appliance repair for every major brand.'),
+ dict(slug='maineville-oh', name='Maineville', county='Warren County', zips='45039', near=['South Lebanon', 'Loveland', 'Mason'],
+  body='Maineville has many newer homes with high-efficiency laundry and French-door refrigerators. We repair them all.'),
+ dict(slug='south-lebanon-oh', name='South Lebanon', county='Warren County', zips='45065', near=['Lebanon', 'Maineville', 'Mason'],
+  body='We cover South Lebanon for refrigerator, washer, dryer, dishwasher and oven repair.'),
+ dict(slug='monroe-oh', name='Monroe', county='Butler County', zips='45050', near=['Middletown', 'Trenton', 'Liberty Township'],
+  body='We repair appliances in Monroe homes, from established neighborhoods to new construction.'),
+ dict(slug='trenton-oh', name='Trenton', county='Butler County', zips='45067', near=['Monroe', 'Middletown', 'Hamilton'],
+  body='Trenton homeowners get the same fast service as the rest of Greater Cincinnati.'),
+ dict(slug='middletown-oh', name='Middletown', county='Butler and Warren counties', zips='45042, 45044', near=['Monroe', 'Trenton', 'Lebanon'],
+  body='Middletown is one of the larger cities we serve north of Cincinnati. We repair every major appliance and brand here.'),
+ dict(slug='bethel-oh', name='Bethel', county='Clermont County', zips='45106', near=['Batavia', 'Amelia'],
+  body='We repair appliances in Bethel and the eastern part of Clermont County.'),
 ]
 
 GTAG = '''<script async src="https://www.googletagmanager.com/gtag/js?id=AW-18560392892"></script>
@@ -314,7 +390,7 @@ for c in CITIES:
     body = f'''<section><div class="container">
 <h2>Appliance repair in {e(c["name"])}, OH</h2>
 <p>{e(c["body"])}</p>
-<p>We serve all of {e(c["name"])} ({e(c["county"])}), ZIP code{'s' if ',' in c['zips'] else ''} {e(c["zips"])}, plus nearby {e(", ".join(c["near"]))}. Call before 3 PM for same-day service, or book online any time and we\'ll call you to confirm.</p>
+<p>We serve all of {e(c["name"])} ({e(c["county"])}){(', ZIP code'+('s' if ',' in c['zips'] else '')+' '+e(c['zips'])) if c['zips'] else ''}, plus nearby {e(", ".join(c["near"]))}. Call before 3 PM for same-day service, or book online any time and we\'ll call you to confirm.</p>
 <p>The diagnostic visit is $99 and is waived when you go ahead with the repair. You get a flat-rate price before work begins, and every repair has a 90-day workmanship warranty.</p>
 </div></section>
 <section class="alt"><div class="container">
@@ -329,7 +405,7 @@ for c in CITIES:
 </div></section>'''
     p = f'/areas/{c["slug"]}/'
     svc_ld = {"@context":"https://schema.org","@type":"Service","serviceType":"Appliance Repair","name":f'Appliance Repair in {c["name"]}, OH',"provider":{"@id":BUSINESS_ID},"areaServed":{"@type":"Place","name":f'{c["name"]}, OH'},"url":SITE+p}
-    paths.append(page(p, f'Appliance Repair {c["name"]}, OH | Same-Day Service', f'Appliance repair in {c["name"]}, OH ({c["zips"]}). Refrigerator, washer, dryer, dishwasher and oven repair. $99 diagnostic waived with repair. Call {PHONE}.',
+    paths.append(page(p, (f'Appliance Repair {c["name"]}, Cincinnati OH' if c['slug'].endswith('-cincinnati') else f'Appliance Repair {c["name"]}, OH')+' | Same-Day Service', f'Appliance repair in {c["name"]}, OH{(' ('+c["zips"]+')') if c['zips'] and len(c['zips'])<30 else ''}. Refrigerator, washer, dryer, dishwasher and oven repair. $99 diagnostic waived with repair. Call {PHONE}.',
         f'Appliance Repair in <span class="accent">{e(c["name"])}, OH</span>', f'Same-day refrigerator, washer, dryer, dishwasher and oven repair in {c["name"]} and nearby.', body, [H,('Service Areas','/areas/'),(c['name'],p)], [svc_ld]))
 
 # hub pages
@@ -338,8 +414,7 @@ body = f'''<section><div class="container">
 <h2>Areas we serve</h2>
 <p>Our technicians cover Cincinnati and the surrounding suburbs in Hamilton, Butler, Warren and Clermont counties.</p>
 {links_block("Area pages", city_links)}
-<h3 style="margin-top:22px">Also serving</h3>
-<p>{e(", ".join(a for a in ALL_AREAS if a not in [c["name"] for c in CITIES]))}.</p>
+{('<h3 style="margin-top:22px">Also serving</h3><p>'+e(", ".join(_rest))+'.</p>') if (_rest:=[a for a in ALL_AREAS if a not in [c["name"] for c in CITIES]]) else ''}
 {links_block("Services", svc_links)}
 </div></section>'''
 paths.append(page('/areas/', 'Service Areas | Cincinnati Appliance Repair', f'Appliance repair across Greater Cincinnati: Mason, West Chester, Fairfield, Blue Ash, Anderson Township and 40+ more communities. Call {PHONE}.',
