@@ -4,6 +4,7 @@ ROOT = '.'
 SITE = 'https://cincinnati-appliancerepair.com'
 import hashlib
 JSV = hashlib.md5(open('assets/booking.js','rb').read()).hexdigest()[:8]
+TUV = hashlib.md5(open('assets/text-us.js','rb').read()).hexdigest()[:8]
 CSSV = hashlib.md5(open('assets/site.css','rb').read()).hexdigest()[:8]
 PHONE = '(513) 586-5419'
 TEL = '+15135865419'
@@ -306,6 +307,7 @@ def page(path, title, desc, h1, lead, body, crumbs, extra_ld=(), appliance=None)
 </div></footer>
 <div class="mobile-bar"><a href="tel:{TEL}" class="mb-call">📞 Call Now</a><a href="#book" class="mb-book">📅 Book Online</a></div>
 <script src="/assets/booking.js?v={JSV}" defer></script>
+<script src="/assets/text-us.js?v={TUV}" defer></script>
 <script>
 /* Mobile Call/Book bar: hidden on first screen, slides in after scrolling */
 (function(){{var b=document.querySelector('.mobile-bar');if(!b)return;function t(){{b.classList.toggle('show',window.scrollY>window.innerHeight*0.6)}}window.addEventListener('scroll',t,{{passive:true}});t();}})();
