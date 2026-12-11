@@ -1,0 +1,75 @@
+{
+ "ref": "f0858e87e99969166c9ea5c3133b553323d6751c660fb6897237f7db78248bce",
+ "zip": "45208",
+ "city": "Hyde Park",
+ "desc": "A Hyde Park Samsung gas range (NX58M5600SW) clicked in bake and convection and never reached temperature, while the burners worked. The fix was a new oven igniter.",
+ "slug": "samsung-nx58m5600sw-gas-oven-slow-to-heat-hyde-park",
+ "brand": "Samsung",
+ "model": "NX58M5600SW",
+ "short": "Samsung NX58M5600SW gas oven slow to heat",
+ "title": "Samsung Gas Oven Clicks, Heats Slowly and Never Reaches Temperature (NX58M5600SW, Hyde Park)",
+ "photos": [
+  {
+   "alt": "White Samsung NX58M5600SW gas range with five burners in a Hyde Park, Cincinnati kitchen",
+   "file": "samsung-nx58m5600sw-gas-range-hyde-park.webp",
+   "cover": true,
+   "caption": "The customer's Samsung gas range, photographed by our technician on site.",
+   "card_alt": "Samsung gas range repaired in Hyde Park, Cincinnati",
+   "crm_attachment": "6d1814ef-b10a-40ea-9338-6e2f328e8b2a"
+  },
+  {
+   "alt": "Samsung gas oven range rating label showing model NX58M5600SW and May 2019 manufacture date",
+   "blur": [
+    [0.55, 0.34, 0.77, 0.94]
+   ],
+   "file": "samsung-nx58m5600sw-rating-label.webp",
+   "caption": "Rating label: Samsung household gas oven range, manufactured May 2019. Serial number blurred.",
+   "crm_attachment": "c0717bfd-634b-4e4c-8a45-3e6d2710c01c"
+  }
+ ],
+ "own_cta": true,
+ "related": [
+  ["All repair guides", "/guides/"]
+ ],
+ "sections": [
+  {
+   "h": "The problem",
+   "html": "<p>A homeowner in Hyde Park called us about their Samsung gas convection range. The cooktop burners lit and worked normally, but the oven was another story. In both regular bake and convection bake it made a clicking noise, took a long time to warm up and never reached the temperature it was set to.</p>\n{photo:0}"
+  },
+  {
+   "h": "The model",
+   "html": "<p>The range was a Samsung <strong>NX58M5600SW</strong>, a freestanding gas range with five cooktop burners and a convection oven. Its rating label shows it was manufactured in May 2019, so it was about seven years old at the time of the repair.</p>\n{photo:1}"
+  },
+  {
+   "h": "Why the cooktop can work while the oven doesn't",
+   "html": "<p>This combination confuses many people. On a gas range, the cooktop and the oven share the same gas line, but they light in completely different ways. The cooktop burners use a spark igniter, which is the familiar ticking you hear when you turn a knob to Lite. The oven burner uses its own separate ignition system and its own safety valve. So a range with perfectly good burners on top can still have an oven that struggles, and the cause is almost always somewhere in the oven's own ignition path rather than the gas supply to the house.</p>"
+  },
+  {
+   "h": "What our technician found",
+   "html": "<p>Because the burners on top worked, gas was reaching the range, and the problem was limited to the oven. Our technician traced it to the <strong>oven igniter</strong>.</p><p>On most gas ovens like this one, the igniter is a small element that glows red-hot when the oven calls for heat. It does two jobs: it lights the gas, and the current it draws is what tells the oven's gas safety valve to open. As an igniter weakens with age, it can still glow but no longer draws enough current to open the valve fully or quickly. The result is an oven that lights late, cycles on and off, heats very slowly and stalls below the set temperature, exactly the pattern this customer described.</p>"
+  },
+  {
+   "h": "The fix",
+   "html": "<p>We replaced the oven igniter. It was the only part replaced on this range; no control board or gas valve was needed. The job was completed in a single visit and the customer signed off on the repair.</p>"
+  },
+  {
+   "h": "Signs of a weak oven igniter",
+   "html": "<ul class=\"list\">\n<li>The cooktop burners work, but the oven takes much longer than usual to preheat</li>\n<li>The oven never reaches the set temperature, or food comes out undercooked</li>\n<li>Clicking from the oven when it calls for heat, with a long delay before the flame appears</li>\n<li>You can see the igniter glowing but the burner does not light for a minute or more</li>\n<li>A faint gas smell right before the burner finally lights</li>\n</ul>"
+  },
+  {
+   "h": "Is it worth repairing?",
+   "html": "<p>In most cases, yes. An igniter is one of the most common gas oven repairs, and it costs a small fraction of a new range. On a range that is around seven years old with a working cooktop and controls, replacing the igniter usually gives it many more years of normal baking.</p>"
+  },
+  {
+   "h": "What you can check first",
+   "html": "<ol class=\"list\">\n<li>Make sure the cooktop burners light. If they do not, the problem may be the gas supply rather than the oven.</li>\n<li>Look through the broiler or bottom vent while the oven preheats. A glowing igniter with no flame after a minute or two points to a weak igniter.</li>\n<li>Check the oven temperature with a separate oven thermometer, so you know how far off it really is.</li>\n<li>If you smell gas strongly at any point, turn the oven off, ventilate, and call your gas utility.</li>\n</ol>\n<p>If your gas oven is slow to heat, call us at <a href=\"tel:{TEL}\">{PHONE}</a> or <a href=\"/#book\">book online</a>. We serve <a href=\"/areas/hyde-park-cincinnati/\">Hyde Park</a> and all of Greater Cincinnati. More on <a href=\"/oven-range-repair/\">oven and range repair</a> and <a href=\"/brands/samsung-appliance-repair/\">Samsung appliance repair</a>.</p>"
+  }
+ ],
+ "appliance": "Oven / Range",
+ "card_text": "The cooktop worked, but the oven clicked, heated slowly and never reached temperature. A new oven igniter fixed it.",
+ "published": "2026-12-11",
+ "seo_title": "Samsung Gas Oven Slow to Heat (NX58M5600SW) | Hyde Park, OH",
+ "card_title": "Samsung Gas Oven Clicks and Heats Slowly",
+ "repair_date": "2026-11-24",
+ "product_name": "Samsung NX58M5600SW gas convection range"
+}
