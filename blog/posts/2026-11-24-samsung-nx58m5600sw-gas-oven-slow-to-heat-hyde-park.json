@@ -15,21 +15,33 @@
    "cover": true,
    "caption": "The customer's Samsung gas range, photographed by our technician on site.",
    "card_alt": "Samsung gas range repaired in Hyde Park, Cincinnati",
-   "crm_attachment": "6d1814ef-b10a-40ea-9338-6e2f328e8b2a"
+   "crm_attachment": "6d1814ef-b10a-40ea-9338-6e2f328e8b2a",
+   "width": 960,
+   "height": 1280
   },
   {
    "alt": "Samsung gas oven range rating label showing model NX58M5600SW and May 2019 manufacture date",
    "blur": [
-    [0.55, 0.34, 0.77, 0.94]
+    [
+     0.55,
+     0.34,
+     0.77,
+     0.94
+    ]
    ],
    "file": "samsung-nx58m5600sw-rating-label.webp",
    "caption": "Rating label: Samsung household gas oven range, manufactured May 2019. Serial number blurred.",
-   "crm_attachment": "c0717bfd-634b-4e4c-8a45-3e6d2710c01c"
+   "crm_attachment": "c0717bfd-634b-4e4c-8a45-3e6d2710c01c",
+   "width": 960,
+   "height": 1280
   }
  ],
  "own_cta": true,
  "related": [
-  ["All repair guides", "/guides/"]
+  [
+   "All repair guides",
+   "/guides/"
+  ]
  ],
  "sections": [
   {
