@@ -1,0 +1,68 @@
+{
+ "ref": "226e913b04be7d38ce46807939af7dbe62f5b5c659ed52b414dc4609500c11b9",
+ "zip": "45219",
+ "city": "Cincinnati",
+ "desc": "A Cincinnati KitchenAid Superba side-by-side (KSRS25IKWH01) stopped cooling in both sections. Our technician traced it to a failed compressor start relay.",
+ "slug": "kitchenaid-ksrs25ikwh01-side-by-side-freezer-not-cooling-cincinnati",
+ "brand": "KitchenAid",
+ "model": "KSRS25IKWH01",
+ "short": "KitchenAid side-by-side freezer not cooling",
+ "title": "KitchenAid Side-by-Side Freezer Not Cooling, Everything Warm (KSRS25IKWH01, Cincinnati)",
+ "photos": [
+  {
+   "alt": "White KitchenAid Superba side-by-side refrigerator with an ice and water dispenser in a Cincinnati kitchen",
+   "file": "kitchenaid-side-by-side-refrigerator-cincinnati.webp",
+   "cover": true,
+   "caption": "The customer's KitchenAid side-by-side refrigerator, photographed by our technician on site.",
+   "card_alt": "KitchenAid side-by-side refrigerator serviced in Cincinnati, OH",
+   "crm_attachment": "a4941841-60b9-4f03-aa9d-52c677331363"
+  }
+ ],
+ "related": [
+  [
+   "Refrigerator not cooling",
+   "/guides/refrigerator-not-cooling/"
+  ]
+ ],
+ "sections": [
+  {
+   "h": "The problem",
+   "html": "<p>A homeowner in Cincinnati called us because the freezer side of their KitchenAid side-by-side refrigerator had stopped cooling, and everything inside was warm.</p>\n{photo:0}"
+  },
+  {
+   "h": "The model",
+   "html": "<p>The refrigerator was a white KitchenAid Superba side-by-side with an ice and water dispenser in the freezer door. The rating label inside the cabinet shows model <strong>KSRS25IKWH01</strong>.</p>"
+  },
+  {
+   "h": "Why both sections warm up together",
+   "html": "<p>A side-by-side refrigerator has one cooling system for both sides. The compressor pumps refrigerant through a coil behind the freezer wall, and a fan pushes that cold air into the freezer and, through a damper, into the fresh-food side. When only the fresh-food side is warm, the cause is usually airflow, such as a frosted coil or a stuck damper. When the freezer and the refrigerator both warm up at the same time, the cooling itself has usually stopped, and the compressor circuit is the first place to look.</p>"
+  },
+  {
+   "h": "What our technician found",
+   "html": "<p>Our technician traced the problem to the <strong>compressor start relay</strong>. This small part plugs onto the side of the compressor, under the back of the refrigerator. A compressor motor needs an extra push of current to get moving, and the start relay supplies that push for a moment each time the refrigerator calls for cooling, then switches it off once the motor is running.</p><p>When a start relay fails, the compressor can no longer start on its own. You may hear a click from the back of the refrigerator every few minutes as it tries and gives up, or you may hear nothing at all. The lights, the dispenser and often the fans still work, so the refrigerator looks like it is on, but no cooling is happening and the temperature slowly climbs in both sections.</p><p>Our technician also performed maintenance on the refrigerator during the visit.</p>"
+  },
+  {
+   "h": "What it needs",
+   "html": "<p>The repair for this refrigerator is a <strong>new start relay</strong> for the compressor. A start relay is a plug-in part: it is replaced without opening the sealed refrigerant system, so no refrigerant work is involved.</p>"
+  },
+  {
+   "h": "Signs of a failing start relay",
+   "html": "<ul class=\"list\">\n<li>The freezer and the refrigerator both slowly warm up</li>\n<li>A click from the back, near the floor, every few minutes, followed by silence</li>\n<li>Lights, ice and water dispenser and controls still work normally</li>\n<li>The compressor at the back is silent or only clicks instead of humming steadily</li>\n<li>The refrigerator works for a while after being unplugged and plugged back in, then stops again</li>\n</ul>"
+  },
+  {
+   "h": "Is it worth repairing?",
+   "html": "<p>A start relay is one of the less expensive refrigerator repairs, and it costs far less than a new side-by-side. The important question is whether the compressor itself is healthy, because a clicking compressor can also mean the compressor is failing. That is why the compressor should be checked before the relay is replaced, so you know the new part will actually get the refrigerator cooling again. If the compressor is fine, a relay is usually a straightforward, worthwhile repair.</p>"
+  },
+  {
+   "h": "What you can check first",
+   "html": "<ol class=\"list\">\n<li>Make sure the temperature controls were not turned down or switched off by accident.</li>\n<li>Listen at the back of the refrigerator near the floor. Repeated clicking with no steady hum points to the compressor or its start relay.</li>\n<li>Check that the refrigerator has its own outlet and is not on an extension cord, which can make starting harder.</li>\n<li>Move food to a cooler or another freezer right away. A refrigerator that has stopped cooling will not recover by itself.</li>\n</ol>"
+  }
+ ],
+ "appliance": "Refrigerator",
+ "card_text": "The freezer stopped cooling and everything inside was warm. The cause was the compressor start relay.",
+ "published": "2026-12-14",
+ "seo_title": "KitchenAid Side-by-Side Freezer Not Cooling | Cincinnati, OH",
+ "card_title": "KitchenAid Side-by-Side Stops Cooling",
+ "repair_date": "2026-12-01",
+ "product_name": "KitchenAid Superba KSRS25IKWH01 side-by-side refrigerator"
+}
