@@ -1,0 +1,68 @@
+{
+ "ref": "4ed72ef4541a6d788c96cb18a71683ed397096bab7d8b91115d1a5ab85899ae6",
+ "zip": "45150",
+ "city": "Milford",
+ "desc": "A Milford Maytag dishwasher (MDB7749SBM3) powered on but would not start washing. Our technician found a failed circulation pump motor and replaced it.",
+ "slug": "maytag-mdb7749sbm3-dishwasher-wont-start-cycle-milford",
+ "brand": "Maytag",
+ "model": "MDB7749SBM3",
+ "short": "Maytag dishwasher won't start a cycle",
+ "title": "Maytag Dishwasher Powers On but Won't Start a Cycle (MDB7749SBM3, Milford, OH)",
+ "photos": [
+  {
+   "alt": "Stainless steel Maytag built-in dishwasher with a top control panel in a Milford, Ohio kitchen",
+   "file": "maytag-mdb7749sbm3-dishwasher-milford.webp",
+   "cover": true,
+   "caption": "The customer's Maytag dishwasher, photographed by our technician on site.",
+   "card_alt": "Maytag dishwasher repaired in Milford, OH",
+   "crm_attachment": "036e912b-558b-4a7d-b8ce-a987a1a5f75e"
+  }
+ ],
+ "related": [
+  [
+   "All repair guides",
+   "/guides/"
+  ]
+ ],
+ "sections": [
+  {
+   "h": "The problem",
+   "html": "<p>A homeowner in Milford called us because their Maytag dishwasher would power on but would not start the cleaning cycle. The control panel responded, yet the dishwasher never got going with the wash.</p>\n{photo:0}"
+  },
+  {
+   "h": "The model",
+   "html": "<p>The dishwasher was a stainless steel Maytag <strong>MDB7749SBM3</strong>, a built-in model with the controls along the top of the door and a steam option on the cycle panel. The model number comes from the rating label on the edge of the tub, visible with the door open.</p>"
+  },
+  {
+   "h": "What the circulation pump does",
+   "html": "<p>Every wash cycle depends on one motor more than any other: the circulation pump, sometimes called the wash motor. It sits under the tub, takes the water that collects in the sump and pushes it at high pressure up through the spray arms. That spray is what actually cleans the dishes. The control board will power the display, accept a cycle and even let water in, but if the circulation pump does not run, there is no wash, and the dishwasher can sit, stall or stop partway through.</p>"
+  },
+  {
+   "h": "What our technician found",
+   "html": "<p>Our technician traced the problem to the <strong>circulation pump motor assembly</strong>. With the pump not doing its job, the dishwasher had power and responded to the buttons, but it could not carry out a wash cycle.</p><p>Circulation pumps wear out over years of use. Bearings get noisy or seize, the motor windings can fail, and debris such as glass, seeds or labels can get past the filter and jam the impeller. From the outside, all of these look the same: a dishwasher that seems alive but does not wash.</p>"
+  },
+  {
+   "h": "The fix",
+   "html": "<p>The correct circulation pump motor assembly was ordered for this dishwasher. On a return visit our technician installed the new pump, and the job was completed.</p><p>Because the pump is mounted under the tub, this is not a quick swap from the front. The dishwasher generally has to be disconnected and pulled out of its cabinet opening, then reinstalled, leveled and checked for leaks afterward.</p>"
+  },
+  {
+   "h": "Signs of a failing circulation pump",
+   "html": "<ul class=\"list\">\n<li>The display lights up and a cycle can be selected, but no washing sound follows</li>\n<li>Humming from under the dishwasher with no spray inside</li>\n<li>Water fills the bottom of the tub, then the cycle stalls</li>\n<li>Dishes come out dirty or with food still stuck on, even on heavy cycles</li>\n<li>A grinding or buzzing noise from below the tub before the pump stopped completely</li>\n</ul>"
+  },
+  {
+   "h": "Is it worth repairing?",
+   "html": "<p>Often, yes. A circulation pump is one of the more involved dishwasher repairs, but on a dishwasher whose tub, racks, door and controls are in good shape it usually costs well under a comparable new built-in model, without the trouble of removing and reinstalling a whole new unit. Our technician will look at the overall condition of the dishwasher and tell you plainly if a replacement makes more sense.</p>"
+  },
+  {
+   "h": "What you can check first",
+   "html": "<ol class=\"list\">\n<li>Make sure the door is fully latched. Many dishwashers light up with the door open or half-closed but will not start.</li>\n<li>Check that Control Lock or Delay Hours is not turned on.</li>\n<li>Remove and clean the filter at the bottom of the tub. A heavily clogged filter can make the pump struggle.</li>\n<li>Turn the power off at the breaker for a minute, turn it back on and try a normal cycle.</li>\n</ol>"
+  }
+ ],
+ "appliance": "Dishwasher",
+ "card_text": "The control panel lit up, but no wash cycle would run. A failed circulation pump motor was the cause.",
+ "published": "2026-12-16",
+ "seo_title": "Maytag Dishwasher Won't Start a Cycle | Milford, OH",
+ "card_title": "Maytag Dishwasher Won't Start Washing",
+ "repair_date": "2026-11-30",
+ "product_name": "Maytag MDB7749SBM3 built-in dishwasher"
+}
