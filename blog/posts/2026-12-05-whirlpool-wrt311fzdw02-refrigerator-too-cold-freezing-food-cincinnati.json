@@ -15,7 +15,9 @@
    "cover": true,
    "caption": "The customer's Whirlpool top-freezer refrigerator, photographed by our technician on site.",
    "card_alt": "Whirlpool top-freezer refrigerator repaired in Cincinnati, OH",
-   "crm_attachment": "dfaba4d4-3802-4b91-b6cd-5ab58cce9a67"
+   "crm_attachment": "dfaba4d4-3802-4b91-b6cd-5ab58cce9a67",
+   "width": 960,
+   "height": 1280
   },
   {
    "alt": "Whirlpool refrigerator rating label showing model WRT311FZDW02 and a 2022 manufacture date",
@@ -29,7 +31,9 @@
    ],
    "file": "whirlpool-wrt311fzdw02-rating-label.webp",
    "caption": "Rating label: model WRT311FZDW02, manufactured March 2022. Serial number blurred.",
-   "crm_attachment": "beafe6fc-b8bb-4078-8749-0defb5b8e3b2"
+   "crm_attachment": "beafe6fc-b8bb-4078-8749-0defb5b8e3b2",
+   "width": 960,
+   "height": 1280
   }
  ],
  "related": [
