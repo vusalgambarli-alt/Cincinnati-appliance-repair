@@ -1,0 +1,82 @@
+{
+ "ref": "ef28ccfe1c73b70a00e319ee5159b4f97b358785764e78a44f9223c69aa50716",
+ "zip": "45213",
+ "city": "Cincinnati",
+ "desc": "A Cincinnati Whirlpool top-freezer refrigerator (WRT311FZDW02) ran too cold and froze food in the fresh-food section. A new control board was installed.",
+ "slug": "whirlpool-wrt311fzdw02-refrigerator-too-cold-freezing-food-cincinnati",
+ "brand": "Whirlpool",
+ "model": "WRT311FZDW02",
+ "short": "Whirlpool refrigerator too cold",
+ "title": "Whirlpool Top-Freezer Refrigerator Freezing Everything Inside (WRT311FZDW02, Cincinnati)",
+ "photos": [
+  {
+   "alt": "White Whirlpool top-freezer refrigerator in a Cincinnati kitchen with tile wall",
+   "file": "whirlpool-wrt311fzdw02-top-freezer-cincinnati.webp",
+   "cover": true,
+   "caption": "The customer's Whirlpool top-freezer refrigerator, photographed by our technician on site.",
+   "card_alt": "Whirlpool top-freezer refrigerator repaired in Cincinnati, OH",
+   "crm_attachment": "dfaba4d4-3802-4b91-b6cd-5ab58cce9a67"
+  },
+  {
+   "alt": "Whirlpool refrigerator rating label showing model WRT311FZDW02 and a 2022 manufacture date",
+   "blur": [
+    [
+     0.37,
+     0.72,
+     0.5,
+     1
+    ]
+   ],
+   "file": "whirlpool-wrt311fzdw02-rating-label.webp",
+   "caption": "Rating label: model WRT311FZDW02, manufactured March 2022. Serial number blurred.",
+   "crm_attachment": "beafe6fc-b8bb-4078-8749-0defb5b8e3b2"
+  }
+ ],
+ "related": [
+  [
+   "All repair guides",
+   "/guides/"
+  ]
+ ],
+ "sections": [
+  {
+   "h": "The problem",
+   "html": "<p>Most refrigerator calls we get in Cincinnati are about a fridge that is not cold enough. This one was the opposite. The homeowner told us the refrigerator was too cold and was freezing everything, including food in the fresh-food section that should never freeze.</p>\n{photo:0}"
+  },
+  {
+   "h": "The model",
+   "html": "<p>The refrigerator was a white Whirlpool top-freezer, model <strong>WRT311FZDW02</strong>. Its rating label shows a manufacture date of March 2022, so it was less than five years old when we saw it.</p>\n{photo:1}"
+  },
+  {
+   "h": "Why a fridge can run too cold",
+   "html": "<p>In a top-freezer refrigerator like this one, the cold is made in the freezer. Air passes over the evaporator coil, and part of that cold air is sent down into the fresh-food section. How long the compressor runs, and how much cold air reaches each section, is decided by the controls. On this Whirlpool, that job belongs to an electronic control board that reads the temperature and switches the cooling on and off.</p><p>If the control loses track of the real temperature, or keeps the cooling running when it should stop, the refrigerator never gets the signal to rest. Lettuce turns to ice, milk gets slushy and eggs can crack, even though nothing seems broken from the outside.</p>"
+  },
+  {
+   "h": "What our technician found",
+   "html": "<p>Our technician traced the problem to the <strong>control board</strong>. It was not regulating the cooling correctly, so the refrigerator kept cooling well past its setting.</p>"
+  },
+  {
+   "h": "The fix",
+   "html": "<p>A new control board was ordered for this refrigerator. When it arrived, our technician came back and installed it, and the job was completed.</p>"
+  },
+  {
+   "h": "Signs your refrigerator controls are failing",
+   "html": "<ul class=\"list\">\n<li>Food freezes in the fresh-food section, often on the shelves closest to the freezer</li>\n<li>Turning the temperature setting warmer makes no difference</li>\n<li>The compressor seems to run almost all the time</li>\n<li>Ice builds up on items near the back wall of the refrigerator</li>\n<li>Temperatures swing from too cold to warm without a clear reason</li>\n</ul>"
+  },
+  {
+   "h": "Is it worth repairing?",
+   "html": "<p>On a refrigerator only a few years old, usually yes. A control board costs far less than a new refrigerator, and it does not involve the sealed refrigerant system. The cabinet, door seals and compressor on a fridge this age typically have plenty of life left. It also helps to fix it quickly: a refrigerator that runs nonstop uses more electricity and puts extra hours on the compressor.</p>"
+  },
+  {
+   "h": "What you can check first",
+   "html": "<ol class=\"list\">\n<li>Check the temperature setting. Someone may have turned it to the coldest position by accident.</li>\n<li>Keep food a few inches away from the air vent where cold air enters the fresh-food section.</li>\n<li>Put a thermometer in a glass of water on the middle shelf and read it after a few hours. Around 37&deg;F is normal.</li>\n<li>If the setting is normal and food still freezes, the cooling is not being controlled correctly and the refrigerator should be checked.</li>\n</ol>"
+  }
+ ],
+ "appliance": "Refrigerator",
+ "card_text": "The fresh-food side ran so cold it froze what was inside. The control board was replaced.",
+ "published": "2026-12-18",
+ "seo_title": "Whirlpool Refrigerator Too Cold, Freezing Food | Cincinnati, OH",
+ "card_title": "Whirlpool Fridge Freezing Everything",
+ "repair_date": "2026-12-05",
+ "product_name": "Whirlpool WRT311FZDW02 top-freezer refrigerator"
+}
