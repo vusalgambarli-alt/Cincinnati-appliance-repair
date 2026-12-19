@@ -1,0 +1,68 @@
+{
+ "ref": "ca29c2b0c60ad32e2c8119f1654f520750a87aaad3aa292e47ca2f7991768d29",
+ "zip": "45211",
+ "city": "Cheviot",
+ "desc": "A Maytag electric dryer in Cheviot, OH squeaked while it ran. Our technician traced the noise to the drum rollers and idler pulley and replaced them.",
+ "slug": "maytag-dryer-squeaking-rollers-idler-cheviot",
+ "brand": "Maytag",
+ "model": "",
+ "short": "Maytag dryer squeaking",
+ "title": "Squeaking Maytag Dryer: New Drum Rollers and Idler Pulley (Cheviot, OH)",
+ "photos": [
+  {
+   "alt": "White Maytag Commercial Technology dryer with a stainless control panel in a basement laundry area",
+   "file": "maytag-dryer-cheviot.webp",
+   "cover": true,
+   "caption": "The Maytag dryer in Cheviot, photographed by our technician.",
+   "card_alt": "Maytag dryer in Cheviot, OH",
+   "crm_attachment": "eea2763d-43fa-42c5-aee5-af5816543878"
+  }
+ ],
+ "related": [
+  [
+   "Dryer not heating",
+   "/guides/dryer-not-heating/"
+  ]
+ ],
+ "sections": [
+  {
+   "h": "A squeak with every turn",
+   "html": "<p>In Cheviot, a homeowner told us their dryer was squeaking. The noise came and went with the drum, so it was there for the whole length of every load.</p>{photo:0}"
+  },
+  {
+   "h": "The dryer",
+   "html": "<p>The machine was a white <strong>Maytag</strong> front-load dryer from the Commercial Technology line, with a stainless steel control panel and a large glass door. The model number was not recorded for this job, so we are not listing one here.</p>"
+  },
+  {
+   "h": "Where dryer squeaks usually start",
+   "html": "<p>A dryer drum is a large steel cylinder that turns slowly on a few small parts. At the back, it rests on <strong>drum rollers</strong>, small wheels on short shafts. A long belt wraps around the drum and the motor pulley, and an <strong>idler pulley</strong> on a spring arm keeps that belt tight.</p><p>All of these spin thousands of times per load. As the bearings and surfaces wear, they start to squeal or chirp, and the sound repeats in rhythm with the drum. It usually starts as a faint noise and gets louder over months.</p>"
+  },
+  {
+   "h": "What our technician found",
+   "html": "<p>Our technician opened the dryer and determined that the <strong>drum rollers</strong> and the <strong>idler pulley</strong> needed to be replaced.</p>"
+  },
+  {
+   "h": "What was done",
+   "html": "<p>Our technician <strong>replaced the rollers and the idler pulley</strong> on the dryer, and the job was completed.</p>"
+  },
+  {
+   "h": "Noises worth paying attention to",
+   "html": "<ul class=\"list\"><li><strong>Squeaking or chirping</strong> in time with the drum: often rollers or the idler pulley</li><li><strong>Thumping</strong>: a roller with a flat spot, or a shoe or heavy item in the load</li><li><strong>Scraping</strong>: worn drum glides or felt seals at the front or back of the drum</li><li><strong>Loud squealing, then the drum stops turning</strong>: the belt may have slipped or broken</li><li><strong>Rattling</strong>: coins, buttons or a loose screw in the drum or the blower housing</li></ul>"
+  },
+  {
+   "h": "Why it pays to fix a noisy dryer early",
+   "html": "<p>A squeak by itself does not stop the dryer, so it is easy to live with. The risk is that a worn idler pulley can let the belt slip or break, and a roller that seizes can wear into its shaft or put extra load on the motor. Rollers and an idler pulley are routine parts, and replacing them is a straightforward repair compared with a new dryer, especially on a machine that still heats and runs well.</p>"
+  },
+  {
+   "h": "Things you can check yourself",
+   "html": "<ol class=\"list\"><li>Run the dryer empty for a minute. If the noise is gone, something in the load was causing it.</li><li>Check the drum and the lint screen area for coins, pins or small objects.</li><li>Make sure the dryer sits level and does not rock on its feet.</li><li>Clean the lint screen before every load and have the vent duct cleaned regularly; a blocked vent makes the dryer run longer, which also wears the drum parts faster.</li></ol><p>If the squeak keeps coming back, call {PHONE} and we will take a look.</p>"
+  }
+ ],
+ "appliance": "Dryer",
+ "card_text": "A Maytag dryer squeaked through every load. Worn drum rollers and the idler pulley were replaced.",
+ "published": "2026-12-30",
+ "seo_title": "Maytag Dryer Squeaking | Rollers & Idler Pulley | Cheviot, OH",
+ "card_title": "The Squeak Came From the Drum",
+ "repair_date": "2026-11-24",
+ "product_name": "Maytag Commercial Technology front-load dryer"
+}
