@@ -1,0 +1,80 @@
+{
+ "ref": "ff34c390181cd4e13e16620959da650735be641bc842e6384cd404d8dc0e3324",
+ "zip": "45236",
+ "city": "Cincinnati",
+ "desc": "An LG WM9000HVA washer in Cincinnati kept stopping at the rinse cycle after showing a drain problem. Our technician replaced the drain pump and hoses.",
+ "slug": "lg-washer-stops-at-rinse-drain-pump-cincinnati",
+ "brand": "LG",
+ "model": "WM9000HVA",
+ "short": "LG washer stops at rinse",
+ "title": "LG Front-Load Washer Stopped at the Rinse Cycle (WM9000HVA, Cincinnati, OH)",
+ "photos": [
+  {
+   "alt": "LG washer rating label showing model WM9000HVA",
+   "blur": [
+    [
+     0.15,
+     0.545,
+     0.93,
+     0.695
+    ]
+   ],
+   "file": "lg-wm9000hva-washer-rating-label.webp",
+   "cover": true,
+   "caption": "Rating label of the LG washer. Serial number and barcode blurred.",
+   "card_alt": "LG WM9000HVA washer rating label",
+   "crm_attachment": "cdf614a3-28f6-4e48-adae-32273bc76090"
+  }
+ ],
+ "related": [
+  [
+   "LG washer OE error",
+   "/guides/lg-washer-oe-error/"
+  ],
+  [
+   "Washer not draining",
+   "/guides/washer-not-draining/"
+  ]
+ ],
+ "sections": [
+  {
+   "h": "The washer quit halfway through",
+   "html": "<p>A customer in Cincinnati called because their LG washer kept stopping at the rinse cycle. Before that, the washer had shown a draining problem. The customer had already worked on the drain hose, which is a sensible first step, but the washer still stopped at the same point.</p>"
+  },
+  {
+   "h": "Model details",
+   "html": "<p>The machine was an LG <strong>WM9000HVA</strong>, a large-capacity front-load washer. The model number is printed on the rating label shown below, which our technician photographed on site.</p>{photo:0}"
+  },
+  {
+   "h": "Why a drain fault shows up at rinse",
+   "html": "<p>A front-load washer has to empty the drum before it can move on. After the wash portion, it pumps the soapy water out, then refills for the rinse, then pumps out again before the spin. If water is not leaving fast enough, the control waits, and when the drum is still not empty after a set time, it stops the cycle. To the owner, it looks like the washer simply quits at rinse, even though the real problem is on the drain side.</p><p>On LG front-loaders, a drain problem is usually reported with an OE code on the display.</p>"
+  },
+  {
+   "h": "Our technician's findings",
+   "html": "<p>Our technician checked the drain system and determined that the washer needed a new <strong>drain pump and hoses</strong>. In other words, fixing the outside drain hose alone was not going to be enough.</p>"
+  },
+  {
+   "h": "The repair",
+   "html": "<p>The parts were ordered for this model, and on the return visit our technician <strong>replaced the drain pump and the hoses</strong>. The job was completed.</p>"
+  },
+  {
+   "h": "Symptoms of a failing washer drain pump",
+   "html": "<ul class=\"list\"><li>The cycle stops at rinse or spin, or runs far longer than it should</li><li>Water is still in the drum when the door unlocks</li><li>Clothes come out soaking wet</li><li>A humming or grinding sound from the bottom front of the washer during draining</li><li>A drain error code, such as OE on LG washers</li></ul>"
+  },
+  {
+   "h": "Worth repairing?",
+   "html": "<p>Usually, yes. A drain pump is a self-contained part at the bottom of the washer, and replacing it does not involve the drum, bearings, motor or control board. On a large-capacity front-loader that otherwise works well, a pump and hoses cost a small fraction of a new machine.</p>"
+  },
+  {
+   "h": "Before you book a visit",
+   "html": "<ol class=\"list\"><li>Clean the drain pump filter behind the small access door at the bottom front. Put towels and a shallow pan down first; water will come out.</li><li>Check that the drain hose behind the washer is not kinked or pushed too far into the standpipe.</li><li>Make sure the standpipe or laundry sink drains freely on its own.</li><li>Use HE detergent in the right amount; too many suds can slow draining.</li></ol><p>Our <a href=\"/guides/lg-washer-oe-error/\">LG washer OE error guide</a> and <a href=\"/guides/washer-not-draining/\">washer not draining guide</a> go into more detail. If the washer still stops, call {PHONE}.</p>"
+  }
+ ],
+ "appliance": "Washer",
+ "card_text": "The washer quit at the rinse step after a drain warning. A new drain pump and hoses solved it.",
+ "published": "2027-01-01",
+ "seo_title": "LG Washer Stops at Rinse (WM9000HVA) | Cincinnati, OH",
+ "card_title": "Stuck at Rinse, Every Time",
+ "repair_date": "2026-12-04",
+ "product_name": "LG WM9000HVA front-load washer"
+}
