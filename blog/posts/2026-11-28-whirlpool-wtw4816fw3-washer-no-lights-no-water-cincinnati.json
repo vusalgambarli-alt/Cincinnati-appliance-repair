@@ -1,0 +1,68 @@
+{
+ "ref": "6cc9a4efa88cd8299bef307a6e4926fd7b30631dd9b58a2c4a9aa17d4b1b0ead",
+ "zip": "45211",
+ "city": "Cincinnati",
+ "desc": "A Cincinnati Whirlpool top-load washer (WTW4816FW3) showed no lights and would not fill. Our technician replaced the washer's control board.",
+ "slug": "whirlpool-wtw4816fw3-washer-no-lights-no-water-cincinnati",
+ "brand": "Whirlpool",
+ "model": "WTW4816FW3",
+ "short": "Whirlpool washer no lights, no water",
+ "title": "Whirlpool Washer Dead: No Lights, No Display, No Water (WTW4816FW3, Cincinnati)",
+ "photos": [
+  {
+   "alt": "White Whirlpool top-load washer with rotary knobs in a Cincinnati laundry room",
+   "file": "whirlpool-wtw4816fw3-washer-cincinnati.webp",
+   "cover": true,
+   "caption": "The customer's Whirlpool top-load washer, photographed by our technician on site.",
+   "card_alt": "Whirlpool top-load washer repaired in Cincinnati, OH",
+   "crm_attachment": "93ab791b-e80c-44a7-924d-0d210e5efb5d"
+  }
+ ],
+ "related": [
+  [
+   "All repair guides",
+   "/guides/"
+  ]
+ ],
+ "sections": [
+  {
+   "h": "The problem",
+   "html": "<p>A homeowner in Cincinnati called about their Whirlpool top-load washer. The console showed no lights and no display, and when a cycle was tried, no water came into the tub. In other words, the washer was not doing anything at all.</p>\n{photo:0}"
+  },
+  {
+   "h": "The model",
+   "html": "<p>This was a Whirlpool <strong>WTW4816FW3</strong>, a white top-loader with rotary knobs for soil level, wash temperature, cycle, rinse and water level. It is one of Whirlpool's sensing washers, which check the load before deciding how much water to add.</p>"
+  },
+  {
+   "h": "Dead washer: power problem or control problem?",
+   "html": "<p>When a washer shows no lights, the first question is whether power is reaching it. A tripped breaker, a dead outlet or a loose plug all look exactly like a broken washer. Once the outlet is confirmed to be live, attention turns to the parts inside the console.</p><p>On this Whirlpool, the electronic control board does almost everything. It powers the status lights, reads the knobs, opens the water valve and runs the motor. If the board fails, none of those things happen, which is why a dead console and a tub with no water often turn out to be the same problem.</p>"
+  },
+  {
+   "h": "What our technician found",
+   "html": "<p>Our technician traced the problem to the washer's <strong>control board</strong>. With the board not working, the washer could not light up or call for water.</p>"
+  },
+  {
+   "h": "The fix",
+   "html": "<p>A replacement board was ordered for this washer. After it arrived, our technician returned and installed it, and the job was completed.</p>"
+  },
+  {
+   "h": "Signs of a failed washer control board",
+   "html": "<ul class=\"list\">\n<li>No lights on the console even though the outlet works</li>\n<li>The washer clicks or flickers but never starts a cycle</li>\n<li>Knob or button presses do nothing</li>\n<li>The cycle starts but the washer never fills</li>\n<li>Random stops mid-cycle with no clear pattern</li>\n</ul>"
+  },
+  {
+   "h": "Is it worth repairing?",
+   "html": "<p>Often, yes. A control board is one of the pricier washer parts, but it is still well below the cost of a new washer plus delivery and installation. Top-loaders like the WTW4816 have simple, durable mechanical parts, so if the tub, motor and suspension are in good shape, replacing the board brings the whole washer back into use. Our technician will tell you plainly if other wear makes replacement the smarter choice.</p>"
+  },
+  {
+   "h": "What you can check first",
+   "html": "<ol class=\"list\">\n<li>Plug a lamp or phone charger into the washer's outlet to make sure it has power.</li>\n<li>Check the breaker panel and any GFCI outlet nearby that may have tripped.</li>\n<li>Make sure the power cord is pushed all the way into the outlet.</li>\n<li>Unplug the washer for a minute, plug it back in and try a short cycle. If the console stays dark, the washer needs service.</li>\n</ol>"
+  }
+ ],
+ "appliance": "Washer",
+ "card_text": "No lights on the console and no water in the tub. The washer needed a new control board.",
+ "published": "2026-12-16",
+ "seo_title": "Whirlpool Washer No Lights, Won't Fill | Cincinnati, OH",
+ "card_title": "Whirlpool Washer Shows No Signs of Life",
+ "repair_date": "2026-11-28",
+ "product_name": "Whirlpool WTW4816FW3 top-load washer"
+}
