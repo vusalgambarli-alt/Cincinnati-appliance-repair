@@ -1,0 +1,68 @@
+{
+ "ref": "e4e968940384f98bf40e17c454628e571d8f675bdf1fdb86ccbaf69b8b370471",
+ "zip": "45011",
+ "city": "Hamilton",
+ "desc": "The washer half of a Maytag stacked washer/dryer in Hamilton was leaking water. We replaced the drain pump and the drain hose.",
+ "slug": "maytag-stacked-washer-dryer-washer-leaking-hamilton",
+ "brand": "Maytag",
+ "model": "",
+ "short": "Maytag stacked washer leaking",
+ "title": "Maytag Stacked Laundry Unit: Washer Leaking Water on the Floor (Hamilton, OH)",
+ "photos": [
+  {
+   "alt": "White Maytag stacked washer and dryer laundry center in a Hamilton, Ohio laundry room",
+   "file": "maytag-stacked-washer-dryer-hamilton.webp",
+   "cover": true,
+   "caption": "The customer's Maytag stacked washer/dryer, photographed by our technician on site.",
+   "card_alt": "Maytag stacked washer/dryer repaired in Hamilton, OH",
+   "crm_attachment": "d3b12d1e-718d-4015-8299-4e8ed2a93df3"
+  }
+ ],
+ "related": [
+  [
+   "Washer not draining",
+   "/guides/washer-not-draining/"
+  ]
+ ],
+ "sections": [
+  {
+   "h": "The problem",
+   "html": "<p>A homeowner in Hamilton called us because their Maytag stackable washer/dryer was leaking. The water was coming from the washer, the lower half of the unit. The dryer on top was not involved.</p>\n{photo:0}"
+  },
+  {
+   "h": "The unit",
+   "html": "<p>This was a Maytag stacked laundry center: a top-load washer at the bottom with an electric dryer built in above it, in one cabinet. Units like this save floor space in closets and small laundry rooms, but because everything is packed tightly, a leak inside the washer is hard to see until water reaches the floor.</p>"
+  },
+  {
+   "h": "Where washer leaks usually start",
+   "html": "<p>Water enters a washer through the fill valve and leaves through the drain system. Leaks can start at either end, at the tub, or at the door or lid on front-loaders. On a top-load washer, the drain path is a common source: the drain pump pushes water out of the tub, through a hose, and up to the standpipe or laundry sink. The pump has seals and a housing that wear and crack with age, and the hose can split or loosen at its clamps.</p><p>A drain-side leak often shows up only during the drain and spin parts of the cycle, when the pump is pushing water under pressure. That is why a washer can sit full of water without dripping, then leave a puddle right after the spin.</p>"
+  },
+  {
+   "h": "What our technician found",
+   "html": "<p>Our technician traced the leak to the drain system. The <strong>drain pump</strong> and the <strong>drain hose</strong> both needed to be replaced.</p>"
+  },
+  {
+   "h": "The fix",
+   "html": "<p>The correct drain pump and drain hose were ordered for this Maytag. On the return visit our technician installed both parts, and the job was completed.</p>"
+  },
+  {
+   "h": "Signs of a drain pump or drain hose leak",
+   "html": "<ul class=\"list\">\n<li>A puddle shows up after the washer drains or spins, not while it fills</li>\n<li>Water appears at the front or back corners under the washer</li>\n<li>The washer drains slowly or leaves water in the tub</li>\n<li>A humming or grinding sound from the bottom during drain</li>\n<li>Visible cracks, white mineral crust or wet spots on the drain hose</li>\n</ul>"
+  },
+  {
+   "h": "Is it worth repairing?",
+   "html": "<p>For a stacked unit, repair is usually the practical choice. Replacing a laundry center means removing a tall, heavy appliance from a tight space and buying a whole washer and dryer at once. A drain pump and hose cost a fraction of that. If the dryer half works well, fixing the washer side keeps both in service.</p><p>Leaks should not wait, though. Water under a laundry closet can soak into subfloor and baseboards long before anyone notices a stain.</p>"
+  },
+  {
+   "h": "What you can check first",
+   "html": "<ol class=\"list\">\n<li>Note when the water appears: during fill, during wash or after the drain and spin. This helps the technician narrow it down.</li>\n<li>Check that the drain hose is firmly seated in the standpipe or sink and not pushed in too far.</li>\n<li>Look at the hoses behind the washer for drips at the faucets.</li>\n<li>Use the right amount of HE detergent if the washer calls for it; too many suds can spill over.</li>\n<li>Lay a towel down and stop using the washer if the leak is steady.</li>\n</ol>"
+  }
+ ],
+ "appliance": "Washer",
+ "card_text": "Water was leaking from the washer under the dryer. A new drain pump and drain hose solved it.",
+ "published": "2026-12-18",
+ "seo_title": "Maytag Stacked Washer Leaking Water | Hamilton, OH",
+ "card_title": "Maytag Stacked Washer Leaks",
+ "repair_date": "2026-11-27",
+ "product_name": "Maytag stacked washer/dryer laundry center"
+}
