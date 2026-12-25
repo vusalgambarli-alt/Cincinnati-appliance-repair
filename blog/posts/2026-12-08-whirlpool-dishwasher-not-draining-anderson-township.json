@@ -1,0 +1,68 @@
+{
+ "ref": "1f15de603fae4a1eb5564cfdabbf95e41ac2849104ac1a7d11cc722bb62cbf06",
+ "zip": "45230",
+ "city": "Cincinnati",
+ "desc": "A Whirlpool WDT780SAEM1 dishwasher in Anderson Township stopped draining. Our technician replaced the drain pump and the control board and serviced the unit.",
+ "slug": "whirlpool-dishwasher-not-draining-anderson-township",
+ "brand": "Whirlpool",
+ "model": "WDT780SAEM1",
+ "short": "Whirlpool dishwasher not draining",
+ "title": "Whirlpool Dishwasher Left Water in the Tub (WDT780SAEM1, Anderson Township, OH)",
+ "photos": [
+  {
+   "alt": "Stainless steel Whirlpool built-in dishwasher under a white quartz countertop",
+   "file": "whirlpool-wdt780saem1-dishwasher-anderson-township.webp",
+   "cover": true,
+   "caption": "The Whirlpool dishwasher in Anderson Township, photographed by our technician.",
+   "card_alt": "Whirlpool dishwasher in Anderson Township, OH",
+   "crm_attachment": "477d8d5c-6250-4617-9a8a-3c1a24c2cef1"
+  }
+ ],
+ "related": [
+  [
+   "Dishwasher not draining",
+   "/guides/dishwasher-not-draining/"
+  ],
+  [
+   "Whirlpool dishwasher F9 E1 error",
+   "/guides/whirlpool-dishwasher-f9-e1-error/"
+  ]
+ ],
+ "sections": [
+  {
+   "h": "Standing water after the cycle",
+   "html": "<p>A homeowner in Anderson Township called us because their Whirlpool dishwasher was not draining. Instead of finishing with an empty tub, the dishwasher left water sitting in the bottom, which means dishes do not get a proper rinse and the door opens onto a puddle of dirty water.</p>{photo:0}"
+  },
+  {
+   "h": "The dishwasher",
+   "html": "<p>The unit was a Whirlpool <strong>WDT780SAEM1</strong>, a stainless steel built-in dishwasher with the controls along the top edge of the door. The model number was read from the rating label on the side of the door opening.</p>"
+  },
+  {
+   "h": "Two parts behind one symptom",
+   "html": "<p>Our technician checked the drain side of the dishwasher and found that it needed a new <strong>drain pump</strong> and a new <strong>control board</strong>. The pump is the small motor at the bottom of the tub that pushes water out through the drain hose. The control board is the part that tells the pump when to run. If either one fails, the result looks the same from the outside: the cycle ends and the water stays.</p><p>That is why a drain problem is worth a proper diagnosis. Replacing only the pump when the board is not sending it power, or only the board when the pump is worn out, leaves the dishwasher exactly where it started.</p>"
+  },
+  {
+   "h": "The repair",
+   "html": "<p>The parts were ordered for this model, and on the follow-up visit our technician <strong>replaced the drain pump and the control board</strong>. He also <strong>provided maintenance</strong> on the dishwasher during the same visit, and the job was completed.</p>"
+  },
+  {
+   "h": "Signs your dishwasher is not draining properly",
+   "html": "<ul class=\"list\"><li>Clear or cloudy water left in the bottom of the tub when the cycle ends</li><li>A cycle that seems to stop near the end or runs much longer than usual</li><li>A low hum from under the dishwasher with no sound of water moving</li><li>Dishes that come out with a gritty film or a bad smell</li><li>A drain-related error code on Whirlpool models, such as F9 E1</li></ul>"
+  },
+  {
+   "h": "Repair or replace?",
+   "html": "<p>A built-in dishwasher that is in good shape otherwise is usually worth repairing when the problem is limited to the drain system. The tub, racks, spray arms and door are not affected by a failed pump, and swapping a pump and board is far less work than removing a dishwasher from under a stone countertop and fitting a new one. If the tub is rusting through or the door is leaking as well, that changes the math, and our technician will tell you so before any parts are ordered.</p>"
+  },
+  {
+   "h": "Quick checks before you call",
+   "html": "<ol class=\"list\"><li>Pull out the bottom rack and clean the filter assembly. A clogged filter can hold water in the tub on its own.</li><li>If the dishwasher drains through the garbage disposal, run the disposal for a few seconds. A new disposal with the knockout plug still in place will block the drain completely.</li><li>Look under the sink for a kinked or crushed drain hose.</li><li>Run hot water at the kitchen sink before starting the dishwasher, so the first fill is hot.</li></ol><p>If the tub still holds water after these checks, see our <a href=\"/guides/dishwasher-not-draining/\">dishwasher not draining guide</a> or call us at {PHONE}.</p>"
+  }
+ ],
+ "appliance": "Dishwasher",
+ "card_text": "Water stayed in the bottom after every cycle. A new drain pump and control board got it draining again.",
+ "published": "2026-12-25",
+ "seo_title": "Whirlpool Dishwasher Not Draining | Anderson Township, OH",
+ "card_title": "Dishwasher Stuck With Dirty Water",
+ "repair_date": "2026-12-08",
+ "product_name": "Whirlpool WDT780SAEM1 built-in dishwasher"
+}
