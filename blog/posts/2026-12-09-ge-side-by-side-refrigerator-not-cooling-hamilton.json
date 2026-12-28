@@ -1,0 +1,68 @@
+{
+ "ref": "f1afd6b1b27b08e047cd298d060b1be0a4f617ec7141e62fb24558c52c52e99f",
+ "zip": "45011",
+ "city": "Hamilton",
+ "desc": "A GE GSE25HMHBHES side-by-side refrigerator in Hamilton, OH was not cooling. Our technician replaced the fan motor and temperature sensor and serviced it.",
+ "slug": "ge-side-by-side-refrigerator-not-cooling-hamilton",
+ "brand": "GE",
+ "model": "GSE25HMHBHES",
+ "short": "GE refrigerator not cooling",
+ "title": "GE Side-by-Side Refrigerator Stopped Cooling (GSE25HMHBHES, Hamilton, OH)",
+ "photos": [
+  {
+   "alt": "GE side-by-side refrigerator with a slate finish and a door dispenser, seen from the side",
+   "file": "ge-gse25hmhbhes-refrigerator-hamilton.webp",
+   "cover": true,
+   "caption": "The GE side-by-side refrigerator in Hamilton, photographed by our technician.",
+   "card_alt": "GE side-by-side refrigerator in Hamilton, OH",
+   "crm_attachment": "612c06e1-71fe-4aae-a91a-cbae4ac8647d"
+  }
+ ],
+ "related": [
+  [
+   "Refrigerator not cooling",
+   "/guides/refrigerator-not-cooling/"
+  ]
+ ],
+ "sections": [
+  {
+   "h": "A refrigerator that would not stay cold",
+   "html": "<p>The call from Hamilton was short and clear: the refrigerator was not cooling. When the fresh-food side of a fridge warms up, milk and leftovers are the first to go, so a problem like this tends to turn urgent quickly.</p>{photo:0}"
+  },
+  {
+   "h": "About this GE",
+   "html": "<p>The refrigerator was a GE <strong>GSE25HMHBHES</strong>, a side-by-side model with the freezer on the left, the fresh-food section on the right and a water and ice dispenser in the freezer door. The model number comes from the rating label inside the cabinet.</p>"
+  },
+  {
+   "h": "How cold air reaches the fresh-food side",
+   "html": "<p>In most side-by-side refrigerators, there is only one cooling coil, and it sits behind a panel in the freezer. A fan next to that coil, the evaporator fan, blows the cold air through the freezer and pushes part of it through a duct into the fresh-food section. A temperature sensor reports back to the control how cold the cabinet is, and the control decides how long the system runs.</p><p>So the refrigerator depends on two things working together: air moving, and the control getting an accurate temperature reading. If the fan stops, the cold stays trapped around the coil. If the sensor reads wrong, the control does not know the fridge is warm.</p>"
+  },
+  {
+   "h": "What our technician found",
+   "html": "<p>After checking the refrigerator, our technician determined that the <strong>fan motor</strong> and the <strong>temperature sensor</strong> both needed to be replaced.</p>"
+  },
+  {
+   "h": "The repair",
+   "html": "<p>Our technician <strong>replaced the fan motor and the temperature sensor</strong> and <strong>provided maintenance</strong> on the refrigerator at the same time. The job was completed.</p>"
+  },
+  {
+   "h": "Clues that point to a fan or sensor problem",
+   "html": "<ul class=\"list\"><li>The freezer still feels cold but the fresh-food side is warm</li><li>You no longer hear the soft whoosh of air when the freezer door is open and the door switch is pressed</li><li>A buzzing, clicking or squealing sound from the back wall of the freezer</li><li>Temperatures that swing up and down even though the settings were not changed</li><li>Frost building up on the freezer's back panel</li></ul>"
+  },
+  {
+   "h": "Is it worth fixing?",
+   "html": "<p>For a refrigerator that still has a healthy sealed system, a fan motor and a sensor are reasonable repairs. They do not involve the compressor or refrigerant, and they bring back normal airflow and temperature control. Replacing a full-size side-by-side with a dispenser costs far more, and you also have to deal with delivery, installation and the water line. Where the compressor itself has failed, the decision is different, and we say so plainly when that is the case.</p>"
+  },
+  {
+   "h": "What to try at home first",
+   "html": "<ol class=\"list\"><li>Check that the temperature controls were not bumped to a warmer setting.</li><li>Make sure food is not blocking the air vents on the back wall or between the two compartments.</li><li>Close both doors firmly and check that the door gaskets seal along their full length.</li><li>Vacuum the condenser coils at the bottom or back of the refrigerator if they are covered in dust.</li><li>Keep a thermometer in a glass of water on a middle shelf; a reading above 40°F means food is at risk.</li></ol><p>Read more in our <a href=\"/guides/refrigerator-not-cooling/\">refrigerator not cooling guide</a>, or call {PHONE} to book a visit.</p>"
+  }
+ ],
+ "appliance": "Refrigerator",
+ "card_text": "The refrigerator was not cooling. A new fan motor and temperature sensor were installed.",
+ "published": "2026-12-28",
+ "seo_title": "GE Refrigerator Not Cooling (GSE25HMHBHES) | Hamilton, OH",
+ "card_title": "Warm Fridge, Two Failed Parts",
+ "repair_date": "2026-12-09",
+ "product_name": "GE GSE25HMHBHES side-by-side refrigerator"
+}
