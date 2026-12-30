@@ -15,7 +15,9 @@
    "cover": true,
    "caption": "The washer section of the GE laundry center in Middletown, opened up during the visit.",
    "card_alt": "GE stacked washer repaired in Middletown, OH",
-   "crm_attachment": "2f6e491e-fb1a-4016-98c4-b3523aba92cf"
+   "crm_attachment": "2f6e491e-fb1a-4016-98c4-b3523aba92cf",
+   "width": 960,
+   "height": 1280
   },
   {
    "alt": "GE Appliances rating label showing model GUD27ESSM1WW",
@@ -35,7 +37,9 @@
    ],
    "file": "ge-gud27essm1ww-model-label.webp",
    "caption": "Rating label of the laundry center. Serial number and QR code blurred.",
-   "crm_attachment": "89114459-9130-483c-b13e-27179f43c8ee"
+   "crm_attachment": "89114459-9130-483c-b13e-27179f43c8ee",
+   "width": 960,
+   "height": 1280
   }
  ],
  "related": [
