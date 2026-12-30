@@ -1,0 +1,84 @@
+{
+ "ref": "c20c18ce82b584b4eeec916fdfefdc4b91957d84419a45b121b64f7fc49c2d02",
+ "zip": "45044",
+ "city": "Middletown",
+ "desc": "A GE GUD27ESSM1WW washer-dryer combo in Middletown, OH stopped spinning and left rinse water in the tub. The drum belt had come off; our technician serviced the washer and set it back in place.",
+ "slug": "ge-stacked-washer-not-spinning-drum-belt-middletown",
+ "brand": "GE",
+ "model": "GUD27ESSM1WW",
+ "short": "GE stacked washer not spinning",
+ "title": "GE Stacked Washer Stopped Spinning and Left Water Behind: Drum Belt Put Back in Place (Middletown, OH)",
+ "photos": [
+  {
+   "alt": "White GE stacked washer and dryer unit with the washer lid open, the drain hose and power cord resting on top",
+   "file": "ge-gud27essm1ww-stacked-washer-middletown.webp",
+   "cover": true,
+   "caption": "The washer section of the GE laundry center in Middletown, opened up during the visit.",
+   "card_alt": "GE stacked washer repaired in Middletown, OH",
+   "crm_attachment": "2f6e491e-fb1a-4016-98c4-b3523aba92cf"
+  },
+  {
+   "alt": "GE Appliances rating label showing model GUD27ESSM1WW",
+   "blur": [
+    [
+     0.1,
+     0.73,
+     0.46,
+     0.83
+    ],
+    [
+     0.68,
+     0.45,
+     0.95,
+     0.87
+    ]
+   ],
+   "file": "ge-gud27essm1ww-model-label.webp",
+   "caption": "Rating label of the laundry center. Serial number and QR code blurred.",
+   "crm_attachment": "89114459-9130-483c-b13e-27179f43c8ee"
+  }
+ ],
+ "related": [
+  [
+   "Washer not draining",
+   "/guides/washer-not-draining/"
+  ]
+ ],
+ "sections": [
+  {
+   "h": "The washer quit halfway through",
+   "html": "<p>The homeowner in Middletown called because the washer in their GE stacked laundry center had stopped spinning. Loads finished the wash part of the cycle, but the tub did not spin out and rinse water was left behind, so clothes came out soaked. The dryer on top, which shares the same cabinet, was not part of the complaint.</p>{photo:0}"
+  },
+  {
+   "h": "The unit: a GE laundry center",
+   "html": "<p>The rating label reads <strong>GUD27ESSM1WW</strong>. This is a 27-inch GE unitized washer and dryer: a top-load washer at the bottom and an electric dryer above it, built as one appliance for closets and small laundry rooms. The washer part is reached by removing panels from the lower cabinet, which is more work than on a standalone washer, so a clear diagnosis before taking things apart saves time.</p>{photo:1}"
+  },
+  {
+   "h": "What our technician found and did",
+   "html": "<p>On this design a belt carries the motor's power to the wash basket. When the belt is off its pulleys, the motor can run but the basket barely turns, so the washer cannot spin water out. Our technician opened the washer section, did a general maintenance service and put the drum belt back in place. No new part was recorded for the visit, which fits a belt that came off rather than one that broke.</p>"
+  },
+  {
+   "h": "Why a belt slips off",
+   "html": "<p>A belt usually leaves its pulleys for a reason. Common ones are loads that are too heavy or badly balanced, a large item such as a comforter that throws the tub to one side, and wear that lets the belt stretch. Once it is off, every spin attempt fails the same way. That is why a service visit is also a good moment to check how the washer is loaded and whether it sits level.</p>"
+  },
+  {
+   "h": "Signs of a belt problem",
+   "html": "<ul><li>The motor hums or runs, but the basket turns slowly or not at all.</li><li>Water stays in the tub at the end of the cycle.</li><li>A burning-rubber smell after a heavy load.</li><li>A squeal or slapping sound during agitation or spin.</li></ul><p>A pump problem can look similar, because water also stays in the tub. The difference is whether water leaves the machine at all. If the drain hose stays dry, the pump or a clog is a likelier cause; if water drains but the basket doesn't spin, look at the drive.</p>"
+  },
+  {
+   "h": "Is it worth repairing?",
+   "html": "<p>For a laundry center, almost always. Replacing a stacked unit means replacing both the washer and the dryer, and these units are often built into tight spaces. A belt service is a small job compared with that.</p>"
+  },
+  {
+   "h": "What you can check first",
+   "html": "<ol><li>Run a Drain and Spin cycle with the tub empty. If the basket still doesn't spin, stop: more tries will not help.</li><li>Look at the drain hose behind the unit. It should not be kinked or pushed too deep into the standpipe.</li><li>Don't wash king-size bedding or several heavy items at once in a compact washer.</li><li>Unplug the unit before you open any panel.</li></ol><p>If the washer still won't spin, our team can look at it, usually the same or next day.</p>"
+  }
+ ],
+ "appliance": "Washer",
+ "card_text": "No spin, wet clothes, water left in the tub. On this GE laundry center the drum belt was the answer.",
+ "published": "2026-12-30",
+ "seo_title": "GE Stacked Washer Not Spinning | Middletown, OH Repair",
+ "card_title": "A stacked washer that quit mid-spin",
+ "repair_date": "2026-12-15",
+ "product_name": "GE GUD27ESSM1WW unitized washer and dryer"
+}
