@@ -1,0 +1,78 @@
+{
+ "ref": "ce90957d7a6b10d1010b9bd03e74f9db1b113821540585a24d0365a3703b9dc9",
+ "zip": "45213",
+ "city": "Cincinnati",
+ "desc": "A GE GWE19JYLFFS French-door refrigerator in Cincinnati, OH started making a loud noise. Our technician traced it to the fan motor and the defrost system and replaced both.",
+ "slug": "ge-french-door-refrigerator-loud-noise-fan-defrost-cincinnati",
+ "brand": "GE",
+ "model": "GWE19JYLFFS",
+ "short": "GE refrigerator loud noise",
+ "title": "GE French-Door Refrigerator Suddenly Loud: Fan Motor and Defrost Parts Replaced (Cincinnati, OH)",
+ "photos": [
+  {
+   "alt": "GE Appliances rating label inside the fresh-food section of a French-door refrigerator",
+   "blur": [
+    [
+     0.33,
+     0.68,
+     0.61,
+     0.93
+    ],
+    [
+     0.62,
+     0.45,
+     0.78,
+     0.64
+    ]
+   ],
+   "file": "ge-gwe19jylfffs-refrigerator-label-cincinnati.webp",
+   "cover": true,
+   "caption": "The rating label inside the refrigerator. Serial number and QR code blurred.",
+   "card_alt": "GE refrigerator repaired in Cincinnati, OH",
+   "crm_attachment": "cf69aa1c-2d2a-4dab-8ba2-70f2a1d52971"
+  }
+ ],
+ "related": [
+  [
+   "Refrigerator not cooling",
+   "/guides/refrigerator-not-cooling/"
+  ]
+ ],
+ "sections": [
+  {
+   "h": "A noise that \"sounds bad\"",
+   "html": "<p>The call came in as an emergency: a GE refrigerator in Cincinnati had started making a loud noise, the cause was unknown, and in the homeowner's words it \"sounded bad.\" A sudden new sound from a refrigerator is worth taking seriously. Most of the time it is a moving part wearing out, and if that part is a fan, cooling can drop off soon after.</p>{photo:0}"
+  },
+  {
+   "h": "The refrigerator",
+   "html": "<p>The label inside the fresh-food section identifies the model as <strong>GWE19JYLFFS</strong>, a GE counter-depth French-door refrigerator with the freezer drawer at the bottom. Like most frost-free refrigerators, it uses a fan to move cold air from the evaporator coil and a defrost system that melts frost off that coil several times a day.</p>"
+  },
+  {
+   "h": "What our technician found",
+   "html": "<p>Our technician diagnosed the noise to the fan motor and found that the defrost system also needed to be replaced. The two problems are often connected. When defrosting stops working properly, frost builds up on the evaporator coil and around the fan. The fan blade can then scrape against ice, which makes the loud, uneven sound people notice first, and the motor works harder than it should.</p>"
+  },
+  {
+   "h": "The repair",
+   "html": "<p>The parts were ordered for this model. On a second visit the technician installed the new fan motor and the defrost system parts, and the job was completed. Replacing only the fan would have quieted the refrigerator for a while, but with a defrost fault left in place the ice would have grown back over the new fan.</p>"
+  },
+  {
+   "h": "Signs the noise is coming from the fan",
+   "html": "<ul><li>The noise gets louder or changes when you open the freezer door (many fans pause or slow when a door opens).</li><li>A buzzing, grinding or ticking that comes and goes with the cooling cycle.</li><li>Frost on the back wall of the freezer, or ice you can see behind the vent cover.</li><li>The fresh-food side slowly getting warmer while the freezer still feels cold.</li></ul>"
+  },
+  {
+   "h": "Is it worth repairing?",
+   "html": "<p>A fan motor and defrost repair keeps the sealed system, the compressor and the cabinet in service, which are the expensive parts of a refrigerator. On a counter-depth French-door model like this one, repair is normally far cheaper than replacement and avoids the hassle of fitting a new unit into the same opening.</p>"
+  },
+  {
+   "h": "What you can check first",
+   "html": "<ol><li>Listen at the freezer and at the back of the refrigerator. A noise from the back near the floor is usually the condenser fan or compressor; a noise inside the freezer points to the evaporator fan.</li><li>Check the back wall of the freezer for heavy frost.</li><li>Keep the vents inside clear of food packages so air can move.</li><li>If food is warming, move what you can to a cooler and don't keep turning the temperature colder; that won't fix a fan or defrost fault.</li></ol>"
+  }
+ ],
+ "appliance": "Refrigerator",
+ "card_text": "A new, loud noise from a GE French-door fridge came from the fan, and the defrost system was part of the fix.",
+ "published": "2027-01-01",
+ "seo_title": "GE Refrigerator Making Loud Noise | Cincinnati, OH Repair",
+ "card_title": "When the fridge starts to roar",
+ "repair_date": "2026-12-14",
+ "product_name": "GE GWE19JYLFFS French-door refrigerator"
+}
